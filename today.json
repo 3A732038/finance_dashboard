@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "stocks": {
     "sectors": [
       {
@@ -833,55 +833,55 @@
     }
   },
   "day": {
-    "moodNote": "風險溫度計 20.7 分(前一日 17.7),仍為 Risk-Off。主導分項是股市動能(5.4 分:標普500 低於50日均線3.9%、費半-17.7%)與波動恐慌(VIX 23.81、一年第88百分位),高收益債利差也在近一年高位。週五雖大漲,仍只是超跌反彈;需留意標普週漲5.6%、成長股結束七週弱勢等反向訊號。",
+    "moodNote": "今日休市,行情沿用 11/27 收盤。風險溫度計 20.6 分(前一日 17.7),仍為 Risk-Off。休市期間焦點:廣發證券下修 2027 年 DRAM 漲價預期、新雲業者融資壓力受關注。下週關注:11/30 08:30 中國官方製造業 PMI、12/1 17:00 歐元區 CPI、12/4 20:30 美國非農(預期 9.2 萬,前值 16.5 萬)。",
     "news": [
       {
-        "title": "AI領漲、反彈擴散:納指週漲6.7%、標普週漲5.6%",
-        "summary": "路透:11/27標普500所有類股收紅,非必需消費+2.7%領先;費半+4.7%,輝達僅+0.9%(有報導稱受限晶片抵達上海資料中心)。10年期殖利率約4.94%。標普11月仍累計-3.7%。",
+        "title": "廣發證券下修2027年DRAM漲價預期,美光逼近死亡交叉",
+        "summary": "廣發預期DRAM價格Q1僅漲6%、Q2漲3%,下半年持平(原預期10%/7%/5%/3%),主因中國雲端業者需求放緩;報導並指出SpaceX已降低GPU租賃價格、Meta擬出售多餘算力,美光技術面逼近死亡交叉。",
+        "importance": "high",
+        "category": "半導體",
+        "source": "Benzinga(Longbridge)",
+        "url": "https://longbridge.com/news/100000001770401"
+      },
+      {
+        "title": "Benzinga週報:標普週漲5.6%創2025年4月來最強,Q3 GDP上修至4.3%",
+        "summary": "本週標普+5.6%、那指+6.7%、道瓊+5.5%;輝達週一大漲31%(黃仁勳復任CEO)後動能消退。Q3 GDP年化由3.4%上修至4.3%,10年期殖利率約4.92%、2年期約4.70%,聯準會政策疑慮升溫。",
         "importance": "high",
         "category": "市場",
-        "source": "Reuters(Longbridge)",
-        "url": "https://longbridge.com/news/100000001769108"
-      },
-      {
-        "title": "艾夫斯:黃仁勳下週赴國會,「全球都在看」",
-        "summary": "艾夫斯稱聽證與閉門會議是輝達與整個科技股的關鍵,並列舉資料中心政策、對中監管、Anthropic股價跌破IPO價、黏性通膨與升息風險。輝達週五收146.48美元,近一個月跌33%。",
-        "importance": "high",
-        "category": "公司",
         "source": "Benzinga(Longbridge)",
-        "url": "https://longbridge.com/news/100000001768506"
+        "url": "https://longbridge.com/news/100000001770459"
       },
       {
-        "title": "本週股市反彈背後的警告",
-        "summary": "MarketWatch:輝達週一漲31.5%帶動標普當日+4.7%,隨後兩天回落0.8%、週五再漲1.6%;文中提醒政治與信貸市場逆風仍在,歷史上熊市中的急漲常是警訊。",
+        "title": "IREN:有電沒單、有地缺錢,礦場變雲難在哪?",
+        "summary": "海豚研究:IREN握有逾5GW併網電力,AI雲ARR已超40億美元,但擴張以股權融資為主,股價自高點跌逾八成,較CoreWeave(約-60%)、Nebius(約-30%)更深。",
         "importance": "medium",
-        "category": "市場",
-        "source": "Dow Jones(Longbridge)",
-        "url": "https://longbridge.com/news/100000001769177"
+        "category": "AI",
+        "source": "DolphinResearch(Longbridge)",
+        "url": "https://longbridge.com/news/100000001770628"
       },
       {
-        "title": "黃金漲3%;記憶體股大漲,巴西概念股飆升",
-        "summary": "Benzinga盤中:道瓊約+1%;閃迪+8%,記憶體與儲存股逢低買進;XP Inc因盧拉任命銀行家出任財長大漲18%;美國10月批發庫存月增0.9%,高於預期的0.5%。",
+        "title": "奧利里:民主黨應「跟著資金走」,關注AI與資料中心",
+        "summary": "奧利里稱AI已進入「第二局」,資料中心投資關乎電工與建築工人就業,質疑德州當選州長提出的限制資料中心發展主張;反映期中選舉後資料中心政策風險仍是市場議題。",
         "importance": "medium",
-        "category": "市場",
+        "category": "政策",
         "source": "Benzinga(Longbridge)",
-        "url": "https://longbridge.com/news/100000001768760"
+        "url": "https://longbridge.com/news/100000001770578"
       },
       {
-        "title": "彭博分析師:油價與殖利率下滑,為標普反彈添催化劑",
-        "summary": "卡德莫爾指出Q3 GDP年增4.3%、標普盈餘成長32.9%、油價自10月高點回落逾22%,10年期殖利率降至4.89%;但恐懼與貪婪指數仍在「極度恐懼」區。",
+        "title": "川普媒體、TRUMP幣與WLFI同創歷史新低",
+        "summary": "DJT今年累計-70%;比特幣自高點126,300美元跌至約59,000美元,DJT曾發行可轉債買幣,面臨債權人要求還現風險;WLFI 24小時內重挫逾40%,年初至今-85%,且遭孫宇晨提告。",
         "importance": "medium",
-        "category": "市場",
+        "category": "加密貨幣",
         "source": "Benzinga(Longbridge)",
-        "url": "https://longbridge.com/news/100000001769370"
+        "url": "https://longbridge.com/news/100000001770510"
       },
       {
-        "title": "輝達空頭部位升至接近9月高峰",
-        "summary": "截至11/13結算日,輝達放空股數升9.21%至3.05億股,為流通股1.32%,僅比9/30高峰低1.95%;公司11/17公布財報,每股盈餘2.68美元,優於預期2.47美元。",
+        "title": "斯卡拉穆奇:摩根大通仍在擴張比特幣業務",
+        "summary": "斯卡拉穆奇稱摩根大通私人銀行建議配置10%比特幣、投入5億~10億美元(兩項說法均無法獨立核實);摩根大通資產管理今年2月報告仍認為不宜列為核心配置。比特幣約59,100美元,一年-34.9%。",
         "importance": "low",
-        "category": "公司",
+        "category": "加密貨幣",
         "source": "Benzinga(Longbridge)",
-        "url": "https://longbridge.com/news/100000001768149"
+        "url": "https://longbridge.com/news/100000001770564"
       }
     ],
     "market": {
@@ -1906,8 +1906,8 @@
           "name": "美元指數(DXY)",
           "symbol": "DX-Y.NYB",
           "hint": "美元對歐元、日圓等 6 種主要貨幣的強弱。上升=美元走強,資金常流出新興市場",
-          "value": 104.01,
-          "change": 0.33,
+          "value": 104.04,
+          "change": 0.35,
           "unit": "%",
           "dir": "up",
           "asOf": "2026-11-27",
@@ -1944,7 +1944,7 @@
             104.32,
             103.81,
             103.67,
-            104.01
+            104.04
           ],
           "note": "",
           "check2": {
@@ -1952,9 +1952,9 @@
             "id": ".DXY",
             "cnbc": 104.035,
             "cnbcChange": 0.36,
-            "valueDiff": 0.02,
+            "valueDiff": 0,
             "diffUnit": "%",
-            "changeDiff": 0.03,
+            "changeDiff": 0.01,
             "status": "ok"
           },
           "verified": true
@@ -2326,16 +2326,15 @@
         {
           "name": "比特幣",
           "symbol": "BTC-USD",
-          "value": 59183,
-          "change": -0.91,
+          "value": 58971,
+          "change": -0.46,
           "unit": "%",
           "dir": "down",
-          "asOf": "2026-11-28",
+          "asOf": "2026-11-29",
           "live": true,
           "source": "Yahoo",
           "bigMove": false,
           "series": [
-            77198,
             77435,
             78248,
             76677,
@@ -2364,14 +2363,15 @@
             60378,
             60495,
             59866,
-            59183
+            59321,
+            58971
           ],
           "note": "",
           "check": {
             "src": "FRED",
             "id": "CBBTCUSD",
             "status": "ok",
-            "through": "2026-11-27",
+            "through": "2026-11-28",
             "latest": false,
             "worstDate": "2026-11-25",
             "yahoo": 60378.1992,
@@ -2383,12 +2383,12 @@
           "check2": {
             "src": "CNBC",
             "id": "BTC.CM=",
-            "cnbc": 59186.74,
-            "cnbcChange": -0.91,
-            "valueDiff": 0.01,
+            "cnbc": 58972.25,
+            "cnbcChange": -0.46,
+            "valueDiff": 0,
             "diffUnit": "%",
-            "changeDiff": 0.23,
-            "changeFrom": -1.14,
+            "changeDiff": 0.13,
+            "changeFrom": -0.59,
             "changeAdopted": true,
             "status": "ok"
           },
@@ -2397,16 +2397,15 @@
         {
           "name": "以太幣",
           "symbol": "ETH-USD",
-          "value": 1646.79,
-          "change": -1.12,
+          "value": 1635.32,
+          "change": -0.53,
           "unit": "%",
           "dir": "down",
-          "asOf": "2026-11-28",
+          "asOf": "2026-11-29",
           "live": true,
           "source": "Yahoo",
           "bigMove": false,
           "series": [
-            2241.05,
             2252.75,
             2273.05,
             2248.89,
@@ -2435,14 +2434,15 @@
             1690.77,
             1687.74,
             1661.08,
-            1646.79
+            1645.99,
+            1635.32
           ],
           "note": "",
           "check": {
             "src": "FRED",
             "id": "CBETHUSD",
             "status": "ok",
-            "through": "2026-11-27",
+            "through": "2026-11-28",
             "latest": false,
             "worstDate": "2026-11-26",
             "yahoo": 1687.7418,
@@ -2454,12 +2454,12 @@
           "check2": {
             "src": "CNBC",
             "id": "ETH.CM=",
-            "cnbc": 1646.79,
-            "cnbcChange": -1.12,
-            "valueDiff": 0,
+            "cnbc": 1635.22,
+            "cnbcChange": -0.53,
+            "valueDiff": 0.01,
             "diffUnit": "%",
-            "changeDiff": 0.26,
-            "changeFrom": -0.86,
+            "changeDiff": 0.12,
+            "changeFrom": -0.65,
             "changeAdopted": true,
             "status": "ok"
           },
@@ -2678,7 +2678,7 @@
           "change": -0.15,
           "unit": "%",
           "dir": "down",
-          "asOf": "2026-11-28",
+          "asOf": "2026-11-29",
           "live": false,
           "source": "Yahoo",
           "bigMove": false,
@@ -2732,7 +2732,7 @@
             "src": "CNBC",
             "id": "CNY=",
             "status": "skip",
-            "reason": "報價日期不同(Yahoo 2026-11-28 / CNBC 2026-11-27)"
+            "reason": "報價日期不同(Yahoo 2026-11-29 / CNBC 2026-11-27)"
           },
           "verified": false
         }
@@ -2748,7 +2748,7 @@
         "change": 0,
         "unit": "%",
         "dir": "flat",
-        "period": "2026-11-28",
+        "period": "2026-11-29",
         "freq": "daily",
         "series": [
           4,
@@ -4113,8 +4113,8 @@
       }
     ],
     "calendar": {
-      "from": "2026-11-28",
-      "to": "2026-12-05",
+      "from": "2026-11-29",
+      "to": "2026-12-06",
       "tz": "Asia/Taipei",
       "nasdaqOffset": -1,
       "calibrated": true,
@@ -4122,23 +4122,10 @@
         "start": "2026-12-08",
         "end": "2026-12-09",
         "sep": true,
-        "daysToDecision": 11,
+        "daysToDecision": 10,
         "decisionTpe": "12-10 03:00"
       },
       "events": [
-        {
-          "date": "2026-11-28",
-          "time": "04:30",
-          "sortKey": "2026-11-28T04:30",
-          "country": "美國",
-          "flag": "🇺🇸",
-          "name": "聯準會資產負債表",
-          "raw": "Fed's Balance Sheet",
-          "importance": "medium",
-          "previous": "6,741B",
-          "consensus": "",
-          "actual": "6,732B"
-        },
         {
           "date": "2026-11-30",
           "time": "08:30",
@@ -4149,7 +4136,7 @@
           "raw": "Manufacturing PMI",
           "importance": "high",
           "previous": "49.3",
-          "consensus": "49.5",
+          "consensus": "49.4",
           "actual": ""
         },
         {
@@ -4175,7 +4162,7 @@
           "raw": "German CPI",
           "importance": "medium",
           "previous": "-0.2% / 2.8%",
-          "consensus": "",
+          "consensus": "-0.3% / 2.8%",
           "actual": ""
         },
         {
@@ -4188,7 +4175,7 @@
           "raw": "Exports",
           "importance": "medium",
           "previous": "93.9%",
-          "consensus": "",
+          "consensus": "96.8%",
           "actual": ""
         },
         {
@@ -4214,7 +4201,7 @@
           "raw": "CPI",
           "importance": "high",
           "previous": "4.0% / 0.5%",
-          "consensus": "3.9%",
+          "consensus": "3.8% / -0.4%",
           "actual": ""
         },
         {
@@ -4240,7 +4227,7 @@
           "raw": "JOLTS Job Openings",
           "importance": "medium",
           "previous": "7.523M",
-          "consensus": "",
+          "consensus": "7.490M",
           "actual": ""
         },
         {
@@ -4253,7 +4240,7 @@
           "raw": "CPI",
           "importance": "medium",
           "previous": "2.8% / 0.2%",
-          "consensus": "",
+          "consensus": "2.9% / -0.2%",
           "actual": ""
         },
         {
@@ -4266,7 +4253,7 @@
           "raw": "Unemployment Rate",
           "importance": "medium",
           "previous": "6.5%",
-          "consensus": "",
+          "consensus": "6.5%",
           "actual": ""
         },
         {
@@ -4279,7 +4266,7 @@
           "raw": "Initial Jobless Claims",
           "importance": "medium",
           "previous": "189K",
-          "consensus": "",
+          "consensus": "188K",
           "actual": ""
         },
         {
@@ -4318,7 +4305,7 @@
           "raw": "Nonfarm Payrolls",
           "importance": "high",
           "previous": "165K",
-          "consensus": "90K",
+          "consensus": "92K",
           "actual": ""
         },
         {
@@ -4344,7 +4331,7 @@
           "raw": "Michigan Consumer Sentiment",
           "importance": "medium",
           "previous": "51.5",
-          "consensus": "51.8",
+          "consensus": "53.1",
           "actual": ""
         }
       ],
@@ -4364,7 +4351,7 @@
     },
     "mood": "risk-off",
     "risk": {
-      "score": 20.7,
+      "score": 20.6,
       "zone": "risk-off",
       "asOf": "2026-11-27",
       "zones": {
@@ -4399,8 +4386,8 @@
           "key": "haven",
           "name": "避險需求",
           "weight": 15,
-          "score": 39.5,
-          "detail": "近 20 日標普500 減黃金報酬 +3.5 個百分點;美元指數 +1.9%"
+          "score": 39.3,
+          "detail": "近 20 日標普500 減黃金報酬 +3.5 個百分點;美元指數 +2%"
         },
         {
           "key": "curve",
@@ -4708,7 +4695,7 @@
         },
         {
           "d": "2026-11-27",
-          "s": 20.7,
+          "s": 20.6,
           "z": "risk-off"
         }
       ]
@@ -4717,14 +4704,14 @@
   "eventOps": [
     {
       "op": "appendTimeline",
-      "id": "evt-nvidia-huang-probe-2026",
-      "note": "艾夫斯:黃仁勳下週赴國會(週二閉門會議、週四公開聽證,美東時間,台北時間未公布,待官方確認);11/27輝達收146.48美元,近一月跌33%"
+      "id": "evt-ai-debt-credit-selloff-2026",
+      "note": "11/28~29 報導:IREN等新雲業者以股權融資擴張、股價較高點跌逾八成;廣發下修2027年DRAM漲價預期,AI供應鏈獲利預期面臨檢驗"
     },
     {
       "op": "appendTimeline",
-      "id": "evt-fed-hawkish-hike-sep2026",
-      "note": "11/27 10年期殖利率4.94%,Q3 GDP 4.3%;12/4 20:30(台北)公布11月非農,FOMC 12/10 03:00(依慣例推算,待官方確認)"
+      "id": "evt-midterm-ai-datacenter-2026",
+      "note": "11/29 奧利里呼籲民主黨勿限制資料中心發展,稱其攸關中產就業;德州當選州長的限制主張受質疑"
     }
   ],
-  "marketFetchedAt": "2026-11-28T13:02:12.202Z"
+  "marketFetchedAt": "2026-11-29T13:02:13.108Z"
 }
