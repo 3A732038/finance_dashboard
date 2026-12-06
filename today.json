@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "stocks": {
     "sectors": [
       {
@@ -833,7 +833,7 @@
     }
   },
   "day": {
-    "moodNote": "風險溫度計 25 分(前一日 32),維持 Risk-Off 並再下探。主導分項是股市動能 7.5 分:標普500低於50日均線3.5%、費半-14%,12/4費半單日-6.4%;其次波動恐慌 21 分,VIX升至21.67。輝達延後提交10-Q、董事會調查黃仁勳,再度引爆AI疑慮。需留意:殖利率曲線仍正斜率,美債10年期回落至約5.02%。",
+    "moodNote": "今日休市,行情沿用12/04收盤。風險溫度計25分(前一日32),維持Risk-Off。下週焦點:台北12/10 03:00聯準會決議(預期升息一碼,待官方確認)、12/10 21:30美國CPI、Broadcom財報;輝達10-Q最晚12/9提交。部分數據來源不一致,已略過。",
     "market": {
       "indices": [
         {
@@ -1718,45 +1718,45 @@
           "name": "美債10年期殖利率",
           "symbol": "^TNX",
           "hint": "買美國 10 年期公債每年可拿到的報酬率,是全球房貸、企業借款與股票估值的基準。1bp(基點)= 0.01%",
-          "value": 5.022,
-          "change": -5.4,
+          "value": 5.08,
+          "change": 1,
           "unit": "bp",
-          "dir": "down",
-          "asOf": "2026-12-04",
+          "dir": "up",
+          "asOf": "2026-12-03",
           "live": false,
-          "source": "Yahoo",
+          "source": "美國財政部",
           "bigMove": false,
           "series": [
-            4.988,
-            4.986,
-            4.993,
-            5.045,
-            4.989,
-            4.929,
-            4.894,
-            4.952,
-            4.894,
-            4.837,
-            4.859,
-            4.864,
-            4.983,
-            4.998,
-            5.103,
-            5.154,
-            5.121,
-            5.103,
-            5.066,
-            5.052,
-            4.912,
-            4.918,
-            4.904,
-            4.848,
-            4.936,
-            4.923,
-            5.054,
-            5.076,
-            5.076,
-            5.022
+            5.13,
+            4.96,
+            5,
+            5,
+            4.99,
+            5.05,
+            4.98,
+            4.94,
+            4.91,
+            4.95,
+            4.9,
+            4.84,
+            4.86,
+            4.88,
+            4.98,
+            5.1,
+            5.15,
+            5.12,
+            5.1,
+            5.07,
+            5.04,
+            4.92,
+            4.92,
+            4.91,
+            4.85,
+            4.94,
+            4.93,
+            5.06,
+            5.07,
+            5.08
           ],
           "note": "",
           "check": {
@@ -1764,22 +1764,23 @@
             "id": "DGS10",
             "status": "ok",
             "through": "2026-12-03",
-            "latest": false,
-            "worstDate": "2026-11-30",
-            "yahoo": 4.923,
-            "fred": 4.93,
-            "diff": 0.7,
+            "latest": true,
+            "worstDate": "2026-11-27",
+            "yahoo": 4.94,
+            "fred": 4.94,
+            "diff": 0,
             "diffUnit": "bp",
             "tol": 6
           },
           "check2": {
             "src": "CNBC",
             "id": "US10Y",
-            "cnbc": 5.016,
-            "cnbcChange": -1.182,
-            "valueDiff": 0.6,
-            "diffUnit": "bp",
-            "status": "ok"
+            "status": "ok",
+            "viaPrev": true,
+            "cnbc": 5.076,
+            "cnbcChange": null,
+            "valueDiff": 0.4,
+            "diffUnit": "bp"
           },
           "verified": true
         },
@@ -1787,45 +1788,45 @@
           "name": "美債30年期殖利率",
           "symbol": "^TYX",
           "hint": "最長天期公債的利率,反映市場對長期通膨與美國財政赤字的擔憂",
-          "value": 5.378,
-          "change": -4,
+          "value": 5.42,
+          "change": 0,
           "unit": "bp",
-          "dir": "down",
-          "asOf": "2026-12-04",
+          "dir": "flat",
+          "asOf": "2026-12-03",
           "live": false,
-          "source": "Yahoo",
+          "source": "美國財政部",
           "bigMove": false,
           "series": [
-            5.315,
-            5.301,
-            5.305,
-            5.361,
-            5.329,
-            5.309,
-            5.269,
-            5.324,
-            5.282,
-            5.251,
+            5.42,
+            5.29,
+            5.33,
+            5.31,
+            5.3,
+            5.37,
+            5.32,
+            5.31,
+            5.28,
+            5.32,
+            5.28,
+            5.25,
             5.26,
-            5.256,
+            5.26,
             5.35,
-            5.356,
-            5.433,
-            5.481,
-            5.467,
-            5.458,
-            5.412,
-            5.401,
-            5.303,
-            5.294,
-            5.292,
-            5.235,
-            5.325,
-            5.301,
-            5.415,
-            5.425,
-            5.418,
-            5.378
+            5.43,
+            5.47,
+            5.46,
+            5.46,
+            5.41,
+            5.4,
+            5.31,
+            5.29,
+            5.3,
+            5.24,
+            5.33,
+            5.31,
+            5.41,
+            5.42,
+            5.42
           ],
           "note": "",
           "check": {
@@ -1833,22 +1834,23 @@
             "id": "DGS30",
             "status": "ok",
             "through": "2026-12-03",
-            "latest": false,
-            "worstDate": "2026-11-30",
-            "yahoo": 5.301,
-            "fred": 5.31,
-            "diff": 0.9,
+            "latest": true,
+            "worstDate": "2026-11-27",
+            "yahoo": 5.33,
+            "fred": 5.33,
+            "diff": 0,
             "diffUnit": "bp",
             "tol": 6
           },
           "check2": {
             "src": "CNBC",
             "id": "US30Y",
-            "cnbc": 5.373,
-            "cnbcChange": 0.6797,
-            "valueDiff": 0.5,
-            "diffUnit": "bp",
-            "status": "ok"
+            "status": "ok",
+            "viaPrev": true,
+            "cnbc": 5.418,
+            "cnbcChange": null,
+            "valueDiff": 0.2,
+            "diffUnit": "bp"
           },
           "verified": true
         },
@@ -2270,16 +2272,15 @@
         {
           "name": "比特幣",
           "symbol": "BTC-USD",
-          "value": 41390,
-          "change": -14.3,
+          "value": 46240,
+          "change": 7.24,
           "unit": "%",
-          "dir": "down",
-          "asOf": "2026-12-05",
+          "dir": "up",
+          "asOf": "2026-12-06",
           "live": true,
           "source": "Yahoo",
-          "bigMove": true,
+          "bigMove": false,
           "series": [
-            75747,
             75748,
             74585,
             75223,
@@ -2308,14 +2309,15 @@
             58868,
             52761,
             45358,
-            41390
+            43018,
+            46240
           ],
           "note": "",
           "check": {
             "src": "FRED",
             "id": "CBBTCUSD",
             "status": "mismatch",
-            "through": "2026-12-04",
+            "through": "2026-12-05",
             "latest": false,
             "worstDate": "2026-12-04",
             "yahoo": 45358.2891,
@@ -2327,12 +2329,12 @@
           "check2": {
             "src": "CNBC",
             "id": "BTC.CM=",
-            "cnbc": 41379.19,
-            "cnbcChange": -14.3,
-            "valueDiff": 0.03,
+            "cnbc": 46318.64,
+            "cnbcChange": 7.24,
+            "valueDiff": 0.17,
             "diffUnit": "%",
-            "changeDiff": 5.55,
-            "changeFrom": -8.75,
+            "changeDiff": 0.25,
+            "changeFrom": 7.49,
             "changeAdopted": true,
             "status": "ok"
           },
@@ -2341,16 +2343,15 @@
         {
           "name": "以太幣",
           "symbol": "ETH-USD",
-          "value": 1274.03,
-          "change": -16.63,
+          "value": 1429.01,
+          "change": 8.58,
           "unit": "%",
-          "dir": "down",
-          "asOf": "2026-12-05",
+          "dir": "up",
+          "asOf": "2026-12-06",
           "live": true,
           "source": "Yahoo",
-          "bigMove": true,
+          "bigMove": false,
           "series": [
-            2235.05,
             2236.32,
             2120.98,
             2131.5,
@@ -2379,14 +2380,15 @@
             1645.02,
             1610.95,
             1412.35,
-            1274.03
+            1327.89,
+            1429.01
           ],
           "note": "",
           "check": {
             "src": "FRED",
             "id": "CBETHUSD",
             "status": "ok",
-            "through": "2026-12-04",
+            "through": "2026-12-05",
             "latest": false,
             "worstDate": "2026-12-04",
             "yahoo": 1412.3503,
@@ -2398,12 +2400,12 @@
           "check2": {
             "src": "CNBC",
             "id": "ETH.CM=",
-            "cnbc": 1275.29,
-            "cnbcChange": -16.63,
-            "valueDiff": 0.1,
+            "cnbc": 1429.79,
+            "cnbcChange": 8.58,
+            "valueDiff": 0.05,
             "diffUnit": "%",
-            "changeDiff": 6.84,
-            "changeFrom": -9.79,
+            "changeDiff": 0.96,
+            "changeFrom": 7.62,
             "changeAdopted": true,
             "status": "ok"
           },
@@ -2628,7 +2630,7 @@
           "change": 0.14,
           "unit": "%",
           "dir": "up",
-          "asOf": "2026-12-05",
+          "asOf": "2026-12-06",
           "live": false,
           "source": "Yahoo",
           "bigMove": false,
@@ -2682,7 +2684,7 @@
             "src": "CNBC",
             "id": "CNY=",
             "status": "skip",
-            "reason": "報價日期不同(Yahoo 2026-12-05 / CNBC 2026-12-04)"
+            "reason": "報價日期不同(Yahoo 2026-12-06 / CNBC 2026-12-04)"
           },
           "verified": false
         }
@@ -2690,52 +2692,52 @@
     },
     "news": [
       {
-        "title": "輝達延後提交10-Q,董事會調查CEO黃仁勳,股價單日-7.8%",
-        "summary": "輝達12/4表示,因董事會對黃仁勳的獨立調查,將延後提交截至10/25的第三季10-Q;股價收138.81美元(-7.8%),週跌約8%,再度引發AI疑慮。",
-        "importance": "high",
-        "category": "美股",
-        "source": "Reuters(Longbridge)",
-        "url": "https://longbridge.com/news/100000001805888"
-      },
-      {
-        "title": "黃仁勳12/10出席眾院情報委員會閉門聽證",
-        "summary": "眾院情報委員會表示,黃仁勳將於12/10出席機密聽證,為其第三度赴國會作證;確切時間未公布。",
-        "importance": "high",
-        "category": "美股",
-        "source": "Reuters(Longbridge)",
-        "url": "https://longbridge.com/news/100000001806192"
-      },
-      {
-        "title": "美國11月非農意外-6千人,失業率降至4%",
-        "summary": "11月非農減少6千人(預期增約9萬),前兩月合計下修7.8萬;失業率4%。交易員仍押注下週FOMC升息25bp。",
+        "title": "下週前瞻:Fed升息、CPI與輝達10-Q同週登場",
+        "summary": "CME顯示升息25bp至4.00–4.25%機率約92~97%,Fed主席Warsh記者會、點陣圖為焦點;11月CPI預估年增3.7%、核心2.9%。輝達10-Q最晚12/9提交,與Fed決議同日。",
         "importance": "high",
         "category": "總經",
-        "source": "Benzinga(Longbridge)",
-        "url": "https://longbridge.com/news/100000001803451"
+        "source": "ByteWire News",
+        "url": "https://bytewire.news/fed-meeting-cpi-data-nvidia-deadlines-highlight-week-ahead/"
       },
       {
-        "title": "美債殖利率回落但不全因疲弱就業",
-        "summary": "非農後10年期殖利率曾觸5.11%後回到約5%,2年期降至4.78%;分析認為股市拋售已替聯準會分擔部分緊縮。",
-        "importance": "medium",
-        "category": "債市",
-        "source": "Dow Jones(Longbridge)",
-        "url": "https://longbridge.com/news/100000001803993"
+        "title": "輝達本週蒸發2810億美元,10-Q期限與國會聽證排滿下週",
+        "summary": "輝達12/4收138.81美元,較10/6高點低約42%;黃仁勳12/10出席眾院情報委員會閉門聽證(時間未公布),12/17商務部長盧特尼克將於參院銀行委員會公開作證(時間未公布)。",
+        "importance": "high",
+        "category": "美股",
+        "source": "FourWeekMBA",
+        "url": "https://fourweekmba.com/ai-nvidias-week-ahead-10-q-deadline-on-fed-day-then-congress/"
       },
       {
-        "title": "美股周評:AI警報,網安股飆升、銀行與加密股受壓",
-        "summary": "科技股回撤、網安股因加密警告大漲,Bloom Energy週漲32%;比特幣跌至兩年多低點,拖累Coinbase與區域銀行。",
+        "title": "道瓊50,760:非農-6千人後迎升息週",
+        "summary": "道瓊12/4收50,760.79;週報列出多空參考位51,257(12/2收盤)與50,183(11/25收盤);Fed決議美東12/9 14:00(台北12/10 03:00),CPI美東12/10 08:30。",
         "importance": "medium",
         "category": "美股",
-        "source": "Reuters(Longbridge)",
-        "url": "https://longbridge.com/news/100000001805685"
+        "source": "FinanceFeeds",
+        "url": "https://financefeeds.com/dow-jones-50760-saturday-week-ahead-fed-hike-after-payrolls-fall-bull-51257-bear-50183/"
       },
       {
-        "title": "華爾街週回顧:巴菲特辭世、比特幣最糟一週",
-        "summary": "波克夏宣布巴菲特享壽96歲辭世;比特幣遭遇四年來最差一週,標普500週線大致收平。",
+        "title": "台股週一前瞻:40,000點保衛戰,Fed與Broadcom牽動",
+        "summary": "加權指數上週五收40,963.46;分析師預期週一測試40,000點,12/16期貨結算前震盪偏弱,結算後才可能反彈至42,000~43,000。",
+        "importance": "high",
+        "category": "台股",
+        "source": "BigGo Finance",
+        "url": "https://finance.biggo.com/news/131a3b59-6bae-4531-8841-52fe710ae26c"
+      },
+      {
+        "title": "比特幣自41,400美元反彈至44,600,量子加密疑慮與清算潮交織",
+        "summary": "比特幣單週約-25%,24小時內逾44.8億美元部位遭清算;渣打將年底目標價自10萬降至6萬美元,OpenAI與Anthropic稱研究不影響NIST後量子標準。",
         "importance": "medium",
-        "category": "美股",
-        "source": "Benzinga(Longbridge)",
-        "url": "https://longbridge.com/news/100000001806236"
+        "category": "加密貨幣",
+        "source": "CoinDesk",
+        "url": "https://coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"
+      },
+      {
+        "title": "Fed週財報:Broadcom、Adobe美東12/9盤後公布",
+        "summary": "Broadcom美東12/9盤後公布財報(法說約17:00 ET,台北12/10 06:00,待官方確認),先前指引Q4營收約348億美元;Adobe同日盤後,時間未公布。",
+        "importance": "medium",
+        "category": "財報",
+        "source": "Shattered.io",
+        "url": "https://shattered.io/fed-meeting-broadcom-adobe-earnings-nvidia-10-q-four-events-dec-9-week-ahead-dec-6/"
       }
     ],
     "macro": [
@@ -2748,7 +2750,7 @@
         "change": 0,
         "unit": "%",
         "dir": "flat",
-        "period": "2026-12-04",
+        "period": "2026-12-05",
         "freq": "daily",
         "series": [
           4,
@@ -4113,8 +4115,8 @@
       }
     ],
     "calendar": {
-      "from": "2026-12-05",
-      "to": "2026-12-12",
+      "from": "2026-12-06",
+      "to": "2026-12-13",
       "tz": "Asia/Taipei",
       "nasdaqOffset": -1,
       "calibrated": true,
@@ -4122,7 +4124,7 @@
         "start": "2026-12-08",
         "end": "2026-12-09",
         "sep": true,
-        "daysToDecision": 4,
+        "daysToDecision": 3,
         "decisionTpe": "12-10 03:00",
         "consensus": "4.25%",
         "previous": "4.00%"
@@ -4177,7 +4179,7 @@
           "raw": "Trade Balance",
           "importance": "medium",
           "previous": "712.78B",
-          "consensus": "",
+          "consensus": "745.00B",
           "actual": ""
         },
         {
@@ -4216,7 +4218,7 @@
           "raw": "CPI",
           "importance": "medium",
           "previous": "0.7% / 0.0%",
-          "consensus": "",
+          "consensus": "0.6% / -0.2%",
           "actual": ""
         },
         {
@@ -4255,7 +4257,7 @@
           "raw": "Core CPI",
           "importance": "high",
           "previous": "0.3% / 2.6%",
-          "consensus": "0.2%",
+          "consensus": "0.2% / 2.9%",
           "actual": ""
         },
         {
@@ -4268,7 +4270,7 @@
           "raw": "CPI",
           "importance": "high",
           "previous": "0.4% / 3.7%",
-          "consensus": "0.0%",
+          "consensus": "-0.1% / 3.7%",
           "actual": ""
         },
         {
@@ -4281,7 +4283,7 @@
           "raw": "Initial Jobless Claims",
           "importance": "medium",
           "previous": "181K",
-          "consensus": "",
+          "consensus": "193K",
           "actual": ""
         },
         {
@@ -4294,7 +4296,7 @@
           "raw": "GDP",
           "importance": "medium",
           "previous": "0.2% / 2.1%",
-          "consensus": "",
+          "consensus": "0.1%",
           "actual": ""
         }
       ],
@@ -4678,18 +4680,13 @@
     {
       "op": "appendTimeline",
       "id": "evt-nvidia-huang-probe-2026",
-      "note": "12/4輝達延後提交10-Q並指董事會正調查黃仁勳,股價-7.8%;黃仁勳12/10出席眾院情報委員會閉門聽證(時間未公布)"
+      "note": "輝達10-Q最晚12/9提交;黃仁勳12/10出席眾院情報委員會閉門聽證(時間未公布),12/17盧特尼克赴參院銀行委員會作證(時間未公布)"
     },
     {
       "op": "appendTimeline",
       "id": "evt-fed-hawkish-hike-sep2026",
-      "note": "12/4非農-6千人、失業率4%;CME顯示下週升息25bp機率約92.6%;FOMC台北12/10 03:00公布(待官方確認)"
-    },
-    {
-      "op": "appendTimeline",
-      "id": "evt-ai-debt-credit-selloff-2026",
-      "note": "12/4費半-6.4%、風險溫度計降至25分,比特幣跌至兩年多低點,AI與加密同步承壓"
+      "note": "下週Fed預期升息25bp至4.00–4.25%,決議台北12/10 03:00(待官方確認);11月CPI美東12/10 08:30(台北21:30)預估年增3.7%、核心2.9%"
     }
   ],
-  "marketFetchedAt": "2026-12-05T13:01:53.033Z"
+  "marketFetchedAt": "2026-12-06T13:01:51.931Z"
 }
