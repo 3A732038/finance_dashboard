@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "stocks": {
     "sectors": [
       {
@@ -879,7 +879,7 @@
     }
   },
   "day": {
-    "moodNote": "風險溫度計 16 分(前一日 14),維持 Risk-Off。主導分項是股市動能 0 分(標普500 低於50日線5.9%、費半 -12.9%)與信用壓力 21 分(高收益債利差3.76%,近一年第99百分位)。CPI 3.7%加上Fed預期再升息引爆12/10重挫,12/11費半雖反彈4.2%,台日韓仍大跌;需留意此反彈是否延續。",
+    "moodNote": "今日休市,行情沿用12/11收盤。風險溫度計16分(前一日14),維持Risk-Off,同前次。休市期間博通財報偏強,但AI資金疑慮未散。下週:甲骨文台北12/15、美光12/18(美股盤後,時間未公布)。",
     "market": {
       "indices": [
         {
@@ -1190,7 +1190,7 @@
             8794.95,
             9167.84
           ],
-          "note": "博通大漲帶動,自前一日重挫反彈",
+          "note": "",
           "check2": {
             "src": "CNBC",
             "id": ".SOX",
@@ -1246,7 +1246,7 @@
             38880.12,
             36814.39
           ],
-          "note": "單日重挫2,066點,居史上第六大點數跌幅,台積電-4.74%",
+          "note": "",
           "check2": {
             "src": "CNBC",
             "id": ".TWII",
@@ -1303,7 +1303,7 @@
             310.27,
             290.7
           ],
-          "note": "-6.31%(待確認)",
+          "note": "",
           "verified": false
         },
         {
@@ -2318,16 +2318,15 @@
         {
           "name": "比特幣",
           "symbol": "BTC-USD",
-          "value": 47707,
-          "change": 2.53,
+          "value": 47794,
+          "change": 0.01,
           "unit": "%",
           "dir": "up",
-          "asOf": "2026-12-12",
+          "asOf": "2026-12-13",
           "live": true,
           "source": "Yahoo",
           "bigMove": false,
           "series": [
-            68249,
             64128,
             65305,
             64856,
@@ -2356,14 +2355,15 @@
             50420,
             46877,
             46930,
-            47707
+            47602,
+            47794
           ],
           "note": "",
           "check": {
             "src": "FRED",
             "id": "CBBTCUSD",
             "status": "mismatch",
-            "through": "2026-12-11",
+            "through": "2026-12-12",
             "latest": false,
             "worstDate": "2026-12-09",
             "yahoo": 50420.1289,
@@ -2375,12 +2375,12 @@
           "check2": {
             "src": "CNBC",
             "id": "BTC.CM=",
-            "cnbc": 47699.36,
-            "cnbcChange": 2.53,
-            "valueDiff": 0.02,
+            "cnbc": 47797.3,
+            "cnbcChange": 0.01,
+            "valueDiff": 0.01,
             "diffUnit": "%",
-            "changeDiff": 0.87,
-            "changeFrom": 1.66,
+            "changeDiff": 0.39,
+            "changeFrom": 0.4,
             "changeAdopted": true,
             "status": "ok"
           },
@@ -2389,16 +2389,15 @@
         {
           "name": "以太幣",
           "symbol": "ETH-USD",
-          "value": 1465.03,
-          "change": 1.91,
+          "value": 1473.89,
+          "change": 0.76,
           "unit": "%",
           "dir": "up",
-          "asOf": "2026-12-12",
+          "asOf": "2026-12-13",
           "live": true,
           "source": "Yahoo",
           "bigMove": false,
           "series": [
-            1927.59,
             1769.12,
             1835.5,
             1819.28,
@@ -2427,14 +2426,15 @@
             1509.61,
             1448.06,
             1448.63,
-            1465.03
+            1457.71,
+            1473.89
           ],
           "note": "",
           "check": {
             "src": "FRED",
             "id": "CBETHUSD",
             "status": "mismatch",
-            "through": "2026-12-11",
+            "through": "2026-12-12",
             "latest": false,
             "worstDate": "2026-12-08",
             "yahoo": 1428.8314,
@@ -2446,12 +2446,12 @@
           "check2": {
             "src": "CNBC",
             "id": "ETH.CM=",
-            "cnbc": 1464.96,
-            "cnbcChange": 1.91,
-            "valueDiff": 0,
+            "cnbc": 1474.16,
+            "cnbcChange": 0.76,
+            "valueDiff": 0.02,
             "diffUnit": "%",
-            "changeDiff": 0.78,
-            "changeFrom": 1.13,
+            "changeDiff": 0.35,
+            "changeFrom": 1.11,
             "changeAdopted": true,
             "status": "ok"
           },
@@ -2674,7 +2674,7 @@
           "change": -0.03,
           "unit": "%",
           "dir": "down",
-          "asOf": "2026-12-12",
+          "asOf": "2026-12-13",
           "live": false,
           "source": "Yahoo",
           "bigMove": false,
@@ -2728,7 +2728,7 @@
             "src": "CNBC",
             "id": "CNY=",
             "status": "skip",
-            "reason": "報價日期不同(Yahoo 2026-12-12 / CNBC 2026-12-11)"
+            "reason": "報價日期不同(Yahoo 2026-12-13 / CNBC 2026-12-11)"
           },
           "verified": false
         }
@@ -2736,52 +2736,52 @@
     },
     "news": [
       {
-        "title": "亞股重挫:日經-3.8%、KOSPI-5.4%、台股-5.3%",
-        "summary": "美國11月CPI年增3.7%強化Fed再升息預期,加上AI基建資金疑慮與輝達晶片流向中國遭審查,亞股12/11全面下殺;美股12/10標普500單日跌2.9%、近95%成分股下跌。",
+        "title": "博通財報:AI晶片營收年增245%,上調2027年預測",
+        "summary": "博通Q4營收354.4億美元(預期348.8億),AI半導體營收223億美元;Q1營收指引約387億美元,2027財年AI營收預測上調100億美元至1,250億美元。執行長陳福陽稱對早期AI客戶的融資支持將隨客戶成長而退場,並提及Anthropic可能IPO。",
         "importance": "high",
-        "category": "亞股",
-        "source": "NBC News(美聯社)",
-        "url": "https://www.nbcnews.com/world/asia/market-sell-asia-anxiety-grows-inflation-report-ai-rcna614033"
+        "category": "個股",
+        "source": "Benzinga(經Yahoo Finance)",
+        "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-ceo-expects-ai-customers-023005871.html"
       },
       {
-        "title": "科技股再遭拋售、油價重挫,債市買盤湧入",
-        "summary": "歐股12/11開盤DAX約-2%;美債10年期殖利率一度降至4.89%,德債10年期降至四個月低點3.11%;布蘭特原油早盤因伊朗戰事降溫預期跌約5%。",
-        "importance": "high",
-        "category": "歐美股",
-        "source": "Euronews(經Yahoo Finance)",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/further-sell-off-tech-stocks-071853890.html"
-      },
-      {
-        "title": "美股收盤:博通大漲近9%、那指反彈但道瓊下跌",
-        "summary": "12/11標普500+0.27%、那斯達克+1.09%、道瓊-0.31%;費半+4.24%,博通+8.72%;聯合航空+10.81%,雪佛龍-5.53%,戴爾-8.85%。",
-        "importance": "high",
-        "category": "美股",
-        "source": "Motley Fool",
-        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
-      },
-      {
-        "title": "三大指數本週收跌,為11/20以來最差一週",
-        "summary": "本週標普500約-3.2%、那斯達克約-2.5%;油價降至數月低點,眾議院表決限縮伊朗戰事與以色列總理下台推升和平預期;市場預期1月再升息機率約75%;輝達股價較10月高點近腰斬。",
+        "title": "下週觀察:AI基建交易面臨考驗、盧特尼克赴國會作證",
+        "summary": "Nscale縮減與Anthropic承諾相關的資料中心,引爆AI基建疑慮;美東週一甲骨文財報(台北12/15)、週四美光財報(台北12/18,時間未公布),週四盧特尼克就半導體出口管制與輝達爭議出席參議院銀行委員會;另有零售銷售、工業生產、PMI等數據。",
         "importance": "high",
         "category": "美股",
         "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
+        "url": "https://finance.yahoo.com/markets/article/the-ai-infrastructure-trade-set-for-2-key-rebuttals-as-lutnick-heads-for-congress-what-to-watch-this-week-110000359.html"
       },
       {
-        "title": "台股重挫2,066點,居史上第六大點數跌幅",
-        "summary": "加權收36,814.39點(-5.31%)、成交5,762億元;台積電-4.74%收2,010元,聯發科-8.17%、台達電-8.61%;分析師觀察能否重回5日線與美科技股走勢。",
-        "importance": "high",
-        "category": "台股",
-        "source": "Focus Taiwan",
-        "url": "https://focustaiwan.tw/business/202612110012"
-      },
-      {
-        "title": "TrendForce:台積電Q3晶圓代工市占創高達74%",
-        "summary": "Q3營收467億美元、季增16.2%,三星居次(5.4%)、中芯5.1%;預期Q4先進製程產能仍滿載。新竹科學園區預估2027年營收年增約8%,但增速放緩並提及AI投資不確定性。",
+        "title": "Eisman:黃仁勳回歸後恐加碼「循環融資」",
+        "summary": "空頭大師Eisman認為黃仁勳將擴大對新雲端、AI實驗室的股權、債務與擔保支持;他指AI產業「暫時躲過一劫」,但大模型缺乏護城河、價格戰與資本密集仍是風險,並已降低自身持倉風險。",
         "importance": "medium",
         "category": "個股",
-        "source": "Focus Taiwan",
-        "url": "https://focustaiwan.tw/business/202612120011"
+        "source": "Benzinga(經Yahoo Finance)",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/big-short-investor-steve-eisman-114506636.html"
+      },
+      {
+        "title": "Anthropic上調AI自我改進風險評級、下一代模型訓練延後至1月",
+        "summary": "Anthropic於12/10把「AI協助打造後繼模型」風險由「低」調為「不確定」,下一代前沿模型預訓練延至2027年1月,並設14天等待期與受限算力叢集;12/11收盤股價121.64美元(+4.7%)。",
+        "importance": "medium",
+        "category": "AI",
+        "source": "TheStreet(經Yahoo Finance)",
+        "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-raises-red-flag-weeks-003700970.html"
+      },
+      {
+        "title": "CNBC民調:民眾對通膨處理不滿創新高",
+        "summary": "12/4~12/8調查顯示73%選民不滿川普處理通膨與生活成本(滿意24%),淨值-49為其兩任期最低;近五分之四認為經濟普通或差。CPI年增3.7%,聯準會本月已升息一碼。",
+        "importance": "medium",
+        "category": "總經",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html"
+      },
+      {
+        "title": "新竹科學園區:2027年營收預估2.95兆元創高、增速放緩",
+        "summary": "竹科管理局預估2027年營收新台幣2.95兆元,較2026年估計2.73兆元成長約8%;2026年預期年增60.6%,2027年成長減速,並提及AI投資與國際經濟不確定性。",
+        "importance": "medium",
+        "category": "台股",
+        "source": "Focus Taiwan(中央社)",
+        "url": "https://focustaiwan.tw/business/202612120008"
       }
     ],
     "macro": [
@@ -2794,7 +2794,7 @@
         "change": 0,
         "unit": "%",
         "dir": "flat",
-        "period": "2026-12-11",
+        "period": "2026-12-12",
         "freq": "daily",
         "series": [
           4,
@@ -2854,7 +2854,7 @@
           4,
           4,
           4,
-          4,
+          4.25,
           4.25,
           4.25
         ],
@@ -4159,8 +4159,8 @@
       }
     ],
     "calendar": {
-      "from": "2026-12-12",
-      "to": "2026-12-19",
+      "from": "2026-12-13",
+      "to": "2026-12-20",
       "tz": "Asia/Taipei",
       "nasdaqOffset": -1,
       "calibrated": true,
@@ -4168,7 +4168,7 @@
         "start": "2027-01-26",
         "end": "2027-01-27",
         "sep": false,
-        "daysToDecision": 46,
+        "daysToDecision": 45,
         "decisionTpe": "01-28 03:00"
       },
       "events": [
@@ -4195,7 +4195,7 @@
           "raw": "PPI",
           "importance": "medium",
           "previous": "6.5% / 0.3%",
-          "consensus": "",
+          "consensus": "-0.2%",
           "actual": ""
         },
         {
@@ -4208,7 +4208,7 @@
           "raw": "CPI",
           "importance": "medium",
           "previous": "0.5% / 3.6%",
-          "consensus": "",
+          "consensus": "3.7%",
           "actual": ""
         },
         {
@@ -4221,7 +4221,7 @@
           "raw": "HCOB Eurozone Manufacturing PMI",
           "importance": "medium",
           "previous": "53.0",
-          "consensus": "",
+          "consensus": "52.9",
           "actual": ""
         },
         {
@@ -4233,8 +4233,8 @@
           "name": "零售銷售",
           "raw": "Retail Sales",
           "importance": "medium",
-          "previous": "0.2% / 6.82%",
-          "consensus": "",
+          "previous": "6.82% / 0.2%",
+          "consensus": "0.0%",
           "actual": ""
         },
         {
@@ -4247,7 +4247,7 @@
           "raw": "Industrial Production",
           "importance": "medium",
           "previous": "-0.4% / 1.70%",
-          "consensus": "",
+          "consensus": "0.1%",
           "actual": ""
         },
         {
@@ -4260,7 +4260,7 @@
           "raw": "German Ifo Business Climate Index",
           "importance": "medium",
           "previous": "90.6",
-          "consensus": "",
+          "consensus": "90.7",
           "actual": ""
         },
         {
@@ -4286,7 +4286,7 @@
           "raw": "BoE Interest Rate Decision",
           "importance": "high",
           "previous": "4.00%",
-          "consensus": "4.00%",
+          "consensus": "4.25%",
           "actual": ""
         },
         {
@@ -4299,7 +4299,7 @@
           "raw": "ECB Interest Rate Decision",
           "importance": "high",
           "previous": "2.65%",
-          "consensus": "",
+          "consensus": "2.90%",
           "actual": ""
         },
         {
@@ -4312,7 +4312,7 @@
           "raw": "Housing Starts",
           "importance": "medium",
           "previous": "9.9% / 1.309M",
-          "consensus": "",
+          "consensus": "1.260M",
           "actual": ""
         },
         {
@@ -4325,7 +4325,7 @@
           "raw": "Initial Jobless Claims",
           "importance": "medium",
           "previous": "193K",
-          "consensus": "",
+          "consensus": "195K",
           "actual": ""
         },
         {
@@ -4760,48 +4760,19 @@
   "eventOps": [
     {
       "op": "appendTimeline",
-      "id": "evt-fed-hawkish-hike-sep2026",
-      "note": "美國11月CPI年增3.7%符合預期,但Fed官員暗示2027年再升息2~3次,12/10標普500單日-2.9%;市場定價1月再升息機率約75%",
-      "sources": [
-        {
-          "title": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
-        }
-      ]
-    },
-    {
-      "op": "appendTimeline",
       "id": "evt-nvidia-huang-probe-2026",
-      "note": "美國議員追查輝達晶片流向中國,輝達12/10跌約5.5%、股價較10月高點近腰斬;黃仁勳須返回接受進一步質詢",
-      "sources": [
-        {
-          "title": "Euronews(Yahoo Finance)",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/further-sell-off-tech-stocks-071853890.html"
-        }
-      ]
+      "note": "Eisman預期黃仁勳回歸後將加碼循環融資;下週四(12/17)盧特尼克赴參議院銀行委員會談出口管制與輝達爭議(時間未公布)"
     },
     {
       "op": "appendTimeline",
-      "id": "evt-taiwan-stabilization-fund-2026",
-      "note": "12/11加權-5.31%收36,814點,單日重挫2,066點居史上第六大;台積電收2,010元",
-      "sources": [
-        {
-          "title": "Focus Taiwan",
-          "url": "https://focustaiwan.tw/business/202612110012"
-        }
-      ]
+      "id": "evt-anthropic-ipo-2026",
+      "note": "Anthropic上調AI自我改進風險評級、下一代模型預訓練延至2027年1月,12/11收121.64美元"
     },
     {
       "op": "appendTimeline",
-      "id": "evt-us-iran-ceasefire",
-      "note": "眾議院表決限縮伊朗戰事、以色列總理下台推升和平預期,12/11布蘭特約83美元,油價為數月低點",
-      "sources": [
-        {
-          "title": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
-        }
-      ]
+      "id": "evt-ai-debt-credit-selloff-2026",
+      "note": "Nscale縮減資料中心加深AI基建疑慮;博通財報強勁(AI營收年增245%)提供對照,甲骨文台北12/15、美光台北12/18財報成下週焦點(時間未公布)"
     }
   ],
-  "marketFetchedAt": "2026-12-12T13:02:34.015Z"
+  "marketFetchedAt": "2026-12-13T13:02:32.251Z"
 }
