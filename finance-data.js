@@ -245,7 +245,7 @@ window.FINANCE_DATA = {
       {
         "symbol": "AMD.US",
         "name": "超微",
-        "note": "隨AI晶片股回檔,觀望美光財報與AI資本支出消息",
+        "note": "逆勢收漲,市場觀望美光財報與AI資本支出動向",
         "price": 415.79,
         "change": 1.78,
         "dir": "up",
@@ -299,7 +299,7 @@ window.FINANCE_DATA = {
       {
         "symbol": "AVGO.US",
         "name": "博通",
-        "note": "AI基礎建設融資疑慮下承壓,甲骨文新增420億美元雲端合約提供部分支撐",
+        "note": "小幅收漲,甲骨文新增420億美元雲端合約提供AI需求支撐",
         "price": 349.95,
         "change": 0.53,
         "dir": "up",
@@ -353,7 +353,7 @@ window.FINANCE_DATA = {
       {
         "symbol": "TSLA.US",
         "name": "特斯拉",
-        "note": "12/15 大盤全面收黑,風險資產承壓",
+        "note": "大盤全面收黑下仍小幅收漲",
         "price": 366.18,
         "change": 1,
         "dir": "up",
