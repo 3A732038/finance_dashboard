@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "stocks": {
     "sectors": [
       {
@@ -879,7 +879,7 @@
     }
   },
   "day": {
-    "moodNote": "風險溫度計 38.6 分(前一日 29.5),仍為 Risk-Off 但較前日回升。信用壓力 23.4 分(高收益債利差 3.71%,近一年第 96 百分位)與避險需求 30.4 分(美元指數走強)主導,美股雖連三日反彈,債市尚未確認。需留意:VIX 降至 17.39。部分數據來源不一致,已略過。",
+    "moodNote": "今日休市,行情沿用 12/18 收盤。風險溫度計 38.6 分(前一日 29.5),仍為 Risk-Off。休市期間焦點:Anthropic 股價續創高、市值逾 2.07 兆美元,週一(12/21)納入納斯達克100,生效時間未公布;摩根大通下調標普2027年目標至7,700;輝達出口管制爭議暫告段落。",
     "market": {
       "indices": [
         {
@@ -2320,16 +2320,15 @@
         {
           "name": "比特幣",
           "symbol": "BTC-USD",
-          "value": 47176,
-          "change": 3.55,
+          "value": 46481,
+          "change": -1.03,
           "unit": "%",
-          "dir": "up",
-          "asOf": "2026-12-19",
+          "dir": "down",
+          "asOf": "2026-12-20",
           "live": true,
           "source": "Yahoo",
           "bigMove": false,
           "series": [
-            58799,
             60094,
             61162,
             61211,
@@ -2358,31 +2357,32 @@
             43989,
             44773,
             45703,
-            47176
+            47047,
+            46481
           ],
           "note": "",
           "check": {
             "src": "FRED",
             "id": "CBBTCUSD",
-            "status": "mismatch",
-            "through": "2026-12-18",
+            "status": "ok",
+            "through": "2026-12-19",
             "latest": false,
-            "worstDate": "2026-12-14",
-            "yahoo": 45696.6406,
-            "fred": 44237.8,
-            "diff": 3.3,
+            "worstDate": "2026-12-18",
+            "yahoo": 45702.8281,
+            "fred": 47045.29,
+            "diff": 2.85,
             "diffUnit": "%",
             "tol": 3
           },
           "check2": {
             "src": "CNBC",
             "id": "BTC.CM=",
-            "cnbc": 47177.4,
-            "cnbcChange": 3.55,
-            "valueDiff": 0,
+            "cnbc": 46489.79,
+            "cnbcChange": -1.03,
+            "valueDiff": 0.02,
             "diffUnit": "%",
-            "changeDiff": 0.33,
-            "changeFrom": 3.22,
+            "changeDiff": 0.17,
+            "changeFrom": -1.2,
             "changeAdopted": true,
             "status": "ok"
           },
@@ -2391,16 +2391,15 @@
         {
           "name": "以太幣",
           "symbol": "ETH-USD",
-          "value": 1561.44,
-          "change": 4.39,
+          "value": 1554.04,
+          "change": 0.47,
           "unit": "%",
           "dir": "up",
-          "asOf": "2026-12-19",
+          "asOf": "2026-12-20",
           "live": true,
           "source": "Yahoo",
           "bigMove": false,
           "series": [
-            1619.43,
             1682.2,
             1721.08,
             1708.85,
@@ -2429,14 +2428,15 @@
             1358.84,
             1435.24,
             1514.79,
-            1561.44
+            1563.36,
+            1554.04
           ],
           "note": "",
           "check": {
             "src": "FRED",
             "id": "CBETHUSD",
             "status": "mismatch",
-            "through": "2026-12-18",
+            "through": "2026-12-19",
             "latest": false,
             "worstDate": "2026-12-16",
             "yahoo": 1358.8394,
@@ -2448,12 +2448,12 @@
           "check2": {
             "src": "CNBC",
             "id": "ETH.CM=",
-            "cnbc": 1561.43,
-            "cnbcChange": 4.39,
-            "valueDiff": 0,
+            "cnbc": 1554.58,
+            "cnbcChange": 0.47,
+            "valueDiff": 0.03,
             "diffUnit": "%",
-            "changeDiff": 1.31,
-            "changeFrom": 3.08,
+            "changeDiff": 1.07,
+            "changeFrom": -0.6,
             "changeAdopted": true,
             "status": "ok"
           },
@@ -2669,7 +2669,7 @@
           "change": -0.03,
           "unit": "%",
           "dir": "down",
-          "asOf": "2026-12-19",
+          "asOf": "2026-12-20",
           "live": false,
           "source": "Yahoo",
           "bigMove": false,
@@ -2723,7 +2723,7 @@
             "src": "CNBC",
             "id": "CNY=",
             "status": "skip",
-            "reason": "報價日期不同(Yahoo 2026-12-19 / CNBC 2026-12-18)"
+            "reason": "報價日期不同(Yahoo 2026-12-20 / CNBC 2026-12-18)"
           },
           "verified": false
         }
@@ -2731,34 +2731,34 @@
     },
     "news": [
       {
-        "title": "美股收盤:全面反彈,美光預警拖累半導體",
-        "summary": "美股連三日上漲,11大類股全數收高,非必需消費領漲;美光財報後出口管制與數據中心監管逆風使股價大跌,費半漲幅收斂。紐約聯儲威廉姆斯稱需要更緊縮的貨幣政策,市場仍定價明年再加息。",
-        "source": "Reuters/Longbridge",
-        "url": "https://longbridge.com/news/100000001887395"
-      },
-      {
-        "title": "Anthropic市值破2兆美元;標普週漲3.4%",
-        "summary": "Anthropic週五收漲12.8%、週漲27%,市值約2.07兆美元,週一起納入納斯達克100;傳籌資約170億美元債務購買輝達晶片,緩解AI買家付款能力疑慮。耐克、萊納跌幅大,10年期殖利率升至約4.98%。",
+        "title": "特朗普稱貝森特與盧特尼克已「解決」輝達對華晶片出口爭端",
+        "summary": "特朗普在海湖莊園表示兩位部長分歧屬解讀不同;爭議焦點是Megaspeed遲未列入黑名單,以及輝達董事會11月曾與官員討論黃仁勳復職。",
         "source": "Benzinga/Longbridge",
-        "url": "https://longbridge.com/news/100000001888716"
+        "url": "https://longbridge.com/news/100000001889844"
       },
       {
-        "title": "輝達董事會向參議員披露就黃仁勳復職諮詢政府官員",
-        "summary": "12/16信函稱董事會11月曾與國家情報總監及財長等官員討論;參議員布克要求1/3前回覆17個問題,銀行委員會主席斯科特威脅強制作證。",
+        "title": "龐普利亞諾:輝達加碼開源AI,將挑戰Anthropic領先地位",
+        "summary": "輝達應用深度學習研究副總裁證實公司正投入開放權重模型,市場視為對封閉模型實驗室的新競爭。",
         "source": "Benzinga/Longbridge",
-        "url": "https://longbridge.com/news/100000001888981"
+        "url": "https://longbridge.com/news/100000001889816"
       },
       {
-        "title": "商務部將Megaspeed印尼子公司等47家列入實體清單",
-        "summary": "美國商務部週五將Megaspeed印尼子公司及另46家外國公司列入實體清單,近半位於新加坡與馬來西亞,涉及先進晶片轉運疑慮。",
+        "title": "標普500顯現觸底跡象,Jefferies與摩根大通下調2027年目標",
+        "summary": "標普自12月低點6,883升至7,301,今年僅漲6.15%;摩根大通目標由8,200降至7,700,Jefferies由9,000降至8,200,理由含獲利疲弱與AI超級週期降溫。",
         "source": "Benzinga/Longbridge",
-        "url": "https://longbridge.com/news/100000001888925"
+        "url": "https://longbridge.com/news/100000001889354"
       },
       {
-        "title": "特朗普稱貝森特與盧特尼克已「解決」對華晶片出口爭端",
-        "summary": "兩位內閣官員公開互相指責後,特朗普表示週五會議已達成團結;外界仍關注出口管制鬆緊與國會調查。",
-        "source": "Reuters/Longbridge",
-        "url": "https://longbridge.com/news/100000001888673"
+        "title": "Anthropic股價創高、納入納斯達克100前跳漲",
+        "summary": "股價升至155.2美元歷史新高,市值約2.07兆美元;週一納入納斯達克100將迫使QQQ等ETF買進,但歷史顯示納入後常見回檔。",
+        "source": "Benzinga/Longbridge",
+        "url": "https://longbridge.com/news/100000001889479"
+      },
+      {
+        "title": "本週散戶熱議:美光、Anthropic、甲骨文、輝達、特斯拉",
+        "summary": "美光首季營收636.1億美元、獲蘋果約85億美元採購承諾,財報後股價仍小跌;Anthropic因新模型消息與TeraWulf 52.5億美元債券融資成焦點。",
+        "source": "Benzinga/Longbridge",
+        "url": "https://longbridge.com/news/100000001889235"
       }
     ],
     "macro": [
@@ -2771,7 +2771,7 @@
         "change": 0,
         "unit": "%",
         "dir": "flat",
-        "period": "2026-12-18",
+        "period": "2026-12-20",
         "freq": "daily",
         "series": [
           4,
@@ -2823,8 +2823,8 @@
           4,
           4,
           4,
-          4,
-          4,
+          4.25,
+          4.25,
           4.25,
           4.25,
           4.25,
@@ -4136,8 +4136,8 @@
       }
     ],
     "calendar": {
-      "from": "2026-12-19",
-      "to": "2026-12-26",
+      "from": "2026-12-20",
+      "to": "2026-12-27",
       "tz": "Asia/Taipei",
       "nasdaqOffset": -1,
       "calibrated": false,
@@ -4145,7 +4145,7 @@
         "start": "2027-01-26",
         "end": "2027-01-27",
         "sep": false,
-        "daysToDecision": 39,
+        "daysToDecision": 38,
         "decisionTpe": "01-28 03:00"
       },
       "events": [],
@@ -4153,23 +4153,23 @@
       "warnings": [
         "經濟日曆 2026-12-19 抓取失敗:HTTP 503",
         "經濟日曆 2026-12-20 抓取失敗:HTTP 503",
-        "經濟日曆 2026-12-18 抓取失敗:HTTP 503",
+        "經濟日曆 2026-12-21 抓取失敗:HTTP 503",
         "經濟日曆 2026-12-23 抓取失敗:HTTP 503",
         "經濟日曆 2026-12-22 抓取失敗:HTTP 503",
-        "經濟日曆 2026-12-21 抓取失敗:HTTP 503",
         "經濟日曆 2026-12-24 抓取失敗:HTTP 503",
         "經濟日曆 2026-12-25 抓取失敗:HTTP 503",
         "經濟日曆 2026-12-26 抓取失敗:HTTP 503",
         "經濟日曆 2026-12-27 抓取失敗:HTTP 503",
+        "經濟日曆 2026-12-28 抓取失敗:HTTP 503",
         "無法用初領失業金校準 Nasdaq 日期偏移,沿用預設 -1 天",
-        "財報日曆 2026-12-19 抓取失敗:HTTP 503",
         "財報日曆 2026-12-20 抓取失敗:HTTP 503",
-        "財報日曆 2026-12-18 抓取失敗:HTTP 503",
+        "財報日曆 2026-12-21 抓取失敗:HTTP 503",
+        "財報日曆 2026-12-19 抓取失敗:HTTP 503",
         "財報日曆 2026-12-22 抓取失敗:HTTP 503",
         "財報日曆 2026-12-23 抓取失敗:HTTP 503",
-        "財報日曆 2026-12-21 抓取失敗:HTTP 503",
         "財報日曆 2026-12-24 抓取失敗:HTTP 503",
-        "財報日曆 2026-12-25 抓取失敗:HTTP 503"
+        "財報日曆 2026-12-25 抓取失敗:HTTP 503",
+        "財報日曆 2026-12-26 抓取失敗:HTTP 503"
       ]
     },
     "mood": "risk-off",
@@ -4528,23 +4528,13 @@
     {
       "op": "appendTimeline",
       "id": "evt-nvidia-huang-probe-2026",
-      "note": "12/18董事會信函曝光曾諮詢政府官員;商務部將Megaspeed印尼子公司等47家列入實體清單,特朗普稱貝森特與盧特尼克爭議已解決"
-    },
-    {
-      "op": "appendTimeline",
-      "id": "evt-ai-debt-credit-selloff-2026",
-      "note": "傳Anthropic洽談籌資約170億美元購買輝達晶片,緩解AI買家付款疑慮;但高收益債利差3.71%仍在近一年高檔、甲骨文長債殖利率約9.4%"
-    },
-    {
-      "op": "appendTimeline",
-      "id": "evt-fed-hawkish-hike-sep2026",
-      "note": "紐約聯儲威廉姆斯12/18稱通膨驅動因素顯示需更緊縮政策;市場約85%定價1月再升息,10年期殖利率4.98%"
+      "note": "12/20報導:特朗普稱貝森特與盧特尼克對晶片出口爭議已解決,國會仍要求輝達說明董事會與官員的討論"
     },
     {
       "op": "appendTimeline",
       "id": "evt-anthropic-ipo-2026",
-      "note": "Anthropic 12/18收漲12.8%,市值約2.07兆美元,將於週一(12/21)開盤前納入納斯達克100"
+      "note": "12/19股價創高155.2美元、市值約2.07兆美元;週一(12/21)納入納斯達克100,生效時間未公布(待官方確認)"
     }
   ],
-  "marketFetchedAt": "2026-12-19T13:01:28.688Z"
+  "marketFetchedAt": "2026-12-20T13:01:41.669Z"
 }
