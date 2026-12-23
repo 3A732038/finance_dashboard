@@ -1,17 +1,17 @@
 {
-  "fetchedAt": "2026-12-22T13:01:53.956Z",
+  "fetchedAt": "2026-12-23T13:11:45.725Z",
   "fresh": {
-    "comparedWith": "2026-12-21",
+    "comparedWith": "2026-12-22",
     "us": {
       "name": "標普500",
-      "asOf": "2026-12-21",
-      "prev": "2026-12-18",
+      "asOf": "2026-12-22",
+      "prev": "2026-12-21",
       "isNew": true
     },
     "tw": {
       "name": "台灣加權指數",
-      "asOf": "2026-12-22",
-      "prev": "2026-12-21",
+      "asOf": "2026-12-23",
+      "prev": "2026-12-22",
       "isNew": true
     },
     "newIndices": [
@@ -37,16 +37,15 @@
       {
         "name": "道瓊工業指數",
         "symbol": "^DJI",
-        "value": 49799.8,
-        "change": 0.45,
+        "value": 49781.23,
+        "change": -0.04,
         "unit": "%",
-        "dir": "up",
-        "asOf": "2026-12-21",
+        "dir": "down",
+        "asOf": "2026-12-22",
         "live": false,
         "source": "Yahoo",
         "bigMove": false,
         "series": [
-          52389.75,
           52231.89,
           52486.49,
           52297.09,
@@ -75,18 +74,19 @@
           47916.42,
           48973.79,
           49574.63,
-          49799.8
+          49799.83,
+          49781.23
         ],
         "note": "",
         "check": {
           "src": "FRED",
           "id": "DJIA",
           "status": "ok",
-          "through": "2026-12-21",
+          "through": "2026-12-22",
           "latest": true,
-          "worstDate": "2026-12-21",
-          "yahoo": 49799.8,
-          "fred": 49799.83,
+          "worstDate": "2026-12-16",
+          "yahoo": 47916.4219,
+          "fred": 47916.42,
           "diff": 0,
           "diffUnit": "%",
           "tol": 0.15
@@ -94,8 +94,8 @@
         "check2": {
           "src": "CNBC",
           "id": ".DJI",
-          "cnbc": 49799.83,
-          "cnbcChange": 0.45,
+          "cnbc": 49781.23,
+          "cnbcChange": -0.04,
           "valueDiff": 0,
           "diffUnit": "%",
           "changeDiff": 0,
@@ -106,16 +106,15 @@
       {
         "name": "標普500",
         "symbol": "^GSPC",
-        "value": 7349.16,
-        "change": 0.66,
+        "value": 7318.07,
+        "change": -0.42,
         "unit": "%",
-        "dir": "up",
-        "asOf": "2026-12-21",
+        "dir": "down",
+        "asOf": "2026-12-22",
         "live": false,
         "source": "Yahoo",
         "bigMove": false,
         "series": [
-          7549.94,
           7520.93,
           7619.38,
           7592.4,
@@ -144,18 +143,19 @@
           6974.08,
           7196.6,
           7301.33,
-          7349.16
+          7349.16,
+          7318.07
         ],
         "note": "",
         "check": {
           "src": "FRED",
           "id": "SP500",
           "status": "ok",
-          "through": "2026-12-18",
-          "latest": false,
-          "worstDate": "2026-12-17",
-          "yahoo": 7196.6001,
-          "fred": 7196.6,
+          "through": "2026-12-22",
+          "latest": true,
+          "worstDate": "2026-12-21",
+          "yahoo": 7349.1602,
+          "fred": 7349.16,
           "diff": 0,
           "diffUnit": "%",
           "tol": 0.15
@@ -163,8 +163,8 @@
         "check2": {
           "src": "CNBC",
           "id": ".SPX",
-          "cnbc": 7349.16,
-          "cnbcChange": 0.66,
+          "cnbc": 7318.07,
+          "cnbcChange": -0.42,
           "valueDiff": 0,
           "diffUnit": "%",
           "changeDiff": 0,
@@ -175,16 +175,15 @@
       {
         "name": "那斯達克綜合指數",
         "symbol": "^IXIC",
-        "value": 25017.28,
-        "change": 0.52,
+        "value": 24745.98,
+        "change": -1.08,
         "unit": "%",
-        "dir": "up",
-        "asOf": "2026-12-21",
+        "dir": "down",
+        "asOf": "2026-12-22",
         "live": false,
         "source": "Yahoo",
         "bigMove": false,
         "series": [
-          25253.14,
           25065.87,
           25466.19,
           25366.09,
@@ -213,17 +212,18 @@
           23448.5,
           24420.18,
           24888.18,
-          25017.28
+          25017.28,
+          24745.98
         ],
         "note": "",
         "check": {
           "src": "FRED",
           "id": "NASDAQCOM",
           "status": "ok",
-          "through": "2026-12-21",
+          "through": "2026-12-22",
           "latest": true,
           "worstDate": "2026-12-21",
-          "yahoo": 25017.283,
+          "yahoo": 25017.2793,
           "fred": 25017.28,
           "diff": 0,
           "diffUnit": "%",
@@ -232,8 +232,8 @@
         "check2": {
           "src": "CNBC",
           "id": ".IXIC",
-          "cnbc": 25017.284,
-          "cnbcChange": 0.52,
+          "cnbc": 24745.98,
+          "cnbcChange": -1.08,
           "valueDiff": 0,
           "diffUnit": "%",
           "changeDiff": 0,
@@ -245,16 +245,15 @@
         "name": "羅素2000",
         "symbol": "^RUT",
         "hint": "美國 2,000 檔中小型股指數,對利率與美國內需景氣較敏感",
-        "value": 2695.66,
-        "change": 0.32,
+        "value": 2676.87,
+        "change": -0.7,
         "unit": "%",
-        "dir": "up",
-        "asOf": "2026-12-21",
+        "dir": "down",
+        "asOf": "2026-12-22",
         "live": false,
         "source": "Yahoo",
         "bigMove": false,
         "series": [
-          2840.81,
           2821.38,
           2846.26,
           2799.06,
@@ -283,14 +282,15 @@
           2606.77,
           2667.86,
           2687.17,
-          2695.66
+          2695.66,
+          2676.87
         ],
         "note": "",
         "check2": {
           "src": "CNBC",
           "id": ".RUT",
-          "cnbc": 2695.659,
-          "cnbcChange": 0.32,
+          "cnbc": 2676.866,
+          "cnbcChange": -0.7,
           "valueDiff": 0,
           "diffUnit": "%",
           "changeDiff": 0,
@@ -302,16 +302,15 @@
         "name": "費城半導體指數",
         "symbol": "^SOX",
         "hint": "美國 30 檔主要半導體股組成(含台積電 ADR),和台股電子股連動很高",
-        "value": 10125.62,
-        "change": -0.67,
+        "value": 9662.64,
+        "change": -4.57,
         "unit": "%",
         "dir": "down",
-        "asOf": "2026-12-21",
+        "asOf": "2026-12-22",
         "live": false,
         "source": "Yahoo",
-        "bigMove": false,
+        "bigMove": true,
         "series": [
-          10033.93,
           9998.33,
           10564.11,
           10506.67,
@@ -340,14 +339,15 @@
           9369.93,
           10180.03,
           10194.41,
-          10125.62
+          10125.62,
+          9662.64
         ],
         "note": "",
         "check2": {
           "src": "CNBC",
           "id": ".SOX",
-          "cnbc": 10125.616,
-          "cnbcChange": -0.67,
+          "cnbc": 9662.635,
+          "cnbcChange": -4.57,
           "valueDiff": 0,
           "diffUnit": "%",
           "changeDiff": 0,
@@ -358,16 +358,15 @@
       {
         "name": "台灣加權指數",
         "symbol": "^TWII",
-        "value": 38667.49,
-        "change": -2.16,
+        "value": 37271.13,
+        "change": -3.61,
         "unit": "%",
         "dir": "down",
-        "asOf": "2026-12-22",
+        "asOf": "2026-12-23",
         "live": false,
         "source": "證交所",
         "bigMove": false,
         "series": [
-          44257.15,
           43091.87,
           43675.12,
           41040.08,
@@ -396,14 +395,15 @@
           38267.23,
           38437.38,
           39520.69,
-          38667.49
+          38667.49,
+          37271.13
         ],
         "note": "",
         "check2": {
           "src": "CNBC",
           "id": ".TWII",
-          "cnbc": 38667.49,
-          "cnbcChange": -2.16,
+          "cnbc": 37271.13,
+          "cnbcChange": -3.61,
           "valueDiff": 0,
           "diffUnit": "%",
           "changeDiff": 0,
@@ -415,16 +415,15 @@
         "name": "櫃買指數",
         "symbol": "^TWOII",
         "hint": "台灣上櫃股票指數,以中小型電子、生技股為主,反映內資與散戶的風險偏好",
-        "value": 304.01,
-        "change": -0.26,
+        "value": 289.94,
+        "change": -4.63,
         "unit": "%",
         "dir": "down",
-        "asOf": "2026-12-22",
+        "asOf": "2026-12-23",
         "live": false,
         "source": "櫃買中心",
-        "bigMove": false,
+        "bigMove": true,
         "series": [
-          344.11,
           335.73,
           342.41,
           319.12,
@@ -453,7 +452,8 @@
           303.62,
           300.16,
           304.8,
-          304.01
+          304.01,
+          289.94
         ],
         "note": "",
         "verified": false
@@ -461,11 +461,11 @@
       {
         "name": "日經225",
         "symbol": "^N225",
-        "value": 61013.6,
-        "change": -0.69,
+        "value": 60196.63,
+        "change": -2.02,
         "unit": "%",
         "dir": "down",
-        "asOf": "2026-12-22",
+        "asOf": "2026-12-23",
         "live": false,
         "source": "Yahoo",
         "bigMove": false,
@@ -499,29 +499,29 @@
           59765.96,
           60482.35,
           61438.76,
-          61013.6
+          60196.63
         ],
         "note": "",
         "check2": {
           "src": "CNBC",
           "id": ".N225",
-          "cnbc": 61013.6,
-          "cnbcChange": -0.69,
+          "cnbc": 60196.63,
+          "cnbcChange": -1.34,
           "valueDiff": 0,
           "diffUnit": "%",
-          "changeDiff": 0,
-          "status": "ok"
+          "changeDiff": 0.68,
+          "status": "mismatch"
         },
-        "verified": true
+        "verified": false
       },
       {
         "name": "南韓KOSPI",
         "symbol": "^KS11",
-        "value": 5173.41,
-        "change": -2.21,
+        "value": 5223.44,
+        "change": -1.26,
         "unit": "%",
         "dir": "down",
-        "asOf": "2026-12-22",
+        "asOf": "2026-12-23",
         "live": false,
         "source": "Yahoo",
         "bigMove": false,
@@ -555,29 +555,29 @@
           5153.66,
           5150.48,
           5290.34,
-          5173.41
+          5223.44
         ],
         "note": "",
         "check2": {
           "src": "CNBC",
           "id": ".KS11",
-          "cnbc": 5173.41,
-          "cnbcChange": -2.21,
+          "cnbc": 5223.44,
+          "cnbcChange": 0.97,
           "valueDiff": 0,
           "diffUnit": "%",
-          "changeDiff": 0,
-          "status": "ok"
+          "changeDiff": 2.23,
+          "status": "mismatch"
         },
-        "verified": true
+        "verified": false
       },
       {
         "name": "恒生指數",
         "symbol": "^HSI",
-        "value": 22230.68,
-        "change": 0.07,
+        "value": 22593.49,
+        "change": 1.7,
         "unit": "%",
         "dir": "up",
-        "asOf": "2026-12-22",
+        "asOf": "2026-12-23",
         "live": false,
         "source": "Yahoo",
         "bigMove": false,
@@ -611,17 +611,17 @@
           21872.67,
           22006.64,
           22214.8,
-          22230.68
+          22593.49
         ],
         "note": "",
         "check2": {
           "src": "CNBC",
           "id": ".HSI",
-          "cnbc": 22230.68,
-          "cnbcChange": 0.07,
+          "cnbc": 22593.49,
+          "cnbcChange": 1.63,
           "valueDiff": 0,
           "diffUnit": "%",
-          "changeDiff": 0,
+          "changeDiff": 0.07,
           "status": "ok"
         },
         "verified": true
@@ -629,11 +629,11 @@
       {
         "name": "上證指數",
         "symbol": "000001.SS",
-        "value": 3603.06,
-        "change": -0.59,
+        "value": 3578.63,
+        "change": -1.26,
         "unit": "%",
         "dir": "down",
-        "asOf": "2026-12-22",
+        "asOf": "2026-12-23",
         "live": false,
         "source": "Yahoo",
         "bigMove": false,
@@ -667,29 +667,29 @@
           3616.04,
           3619.74,
           3624.26,
-          3603.06
+          3578.63
         ],
         "note": "",
         "check2": {
           "src": "CNBC",
           "id": ".SSEC",
-          "cnbc": 3603.057,
-          "cnbcChange": -0.59,
+          "cnbc": 3578.627,
+          "cnbcChange": -0.68,
           "valueDiff": 0,
           "diffUnit": "%",
-          "changeDiff": 0,
-          "status": "ok"
+          "changeDiff": 0.58,
+          "status": "mismatch"
         },
-        "verified": true
+        "verified": false
       },
       {
         "name": "德國DAX",
         "symbol": "^GDAXI",
-        "value": 25921.99,
-        "change": 0.52,
+        "value": 26310.37,
+        "change": 2.03,
         "unit": "%",
         "dir": "up",
-        "asOf": "2026-12-22",
+        "asOf": "2026-12-23",
         "live": true,
         "source": "Yahoo",
         "bigMove": false,
@@ -723,17 +723,17 @@
           25175.51,
           25464.88,
           25786.97,
-          25921.99
+          26310.37
         ],
         "note": "",
         "check2": {
           "src": "CNBC",
           "id": ".GDAXI",
-          "cnbc": 25921.99,
-          "cnbcChange": 0.52,
+          "cnbc": 26310.37,
+          "cnbcChange": 1.43,
           "valueDiff": 0,
           "diffUnit": "%",
-          "changeDiff": 0,
+          "changeDiff": 0.6,
           "status": "ok"
         },
         "verified": true
@@ -741,11 +741,11 @@
       {
         "name": "英國富時100",
         "symbol": "^FTSE",
-        "value": 10786.27,
-        "change": 0.3,
+        "value": 10896.82,
+        "change": 1.33,
         "unit": "%",
         "dir": "up",
-        "asOf": "2026-12-22",
+        "asOf": "2026-12-23",
         "live": true,
         "source": "Yahoo",
         "bigMove": false,
@@ -779,17 +779,17 @@
           10596.3,
           10684.8,
           10753.5,
-          10786.27
+          10896.82
         ],
         "note": "",
         "check2": {
           "src": "CNBC",
           "id": ".FTSE",
-          "cnbc": 10786.37,
-          "cnbcChange": 0.31,
+          "cnbc": 10896.84,
+          "cnbcChange": 0.87,
           "valueDiff": 0,
           "diffUnit": "%",
-          "changeDiff": 0.01,
+          "changeDiff": 0.46,
           "status": "ok"
         },
         "verified": true
@@ -797,11 +797,11 @@
       {
         "name": "印度Sensex",
         "symbol": "^BSESN",
-        "value": 82756.25,
-        "change": -0.63,
+        "value": 82815.05,
+        "change": -0.56,
         "unit": "%",
         "dir": "down",
-        "asOf": "2026-12-22",
+        "asOf": "2026-12-23",
         "live": false,
         "source": "Yahoo",
         "bigMove": false,
@@ -835,7 +835,7 @@
           83586.55,
           83654.4,
           83277.82,
-          82756.25
+          82815.05
         ],
         "note": "",
         "verified": false
@@ -846,16 +846,15 @@
         "name": "VIX恐慌指數",
         "symbol": "^VIX",
         "hint": "由標普500選擇權價格算出市場預期的未來 30 天波動。20 以下偏平靜,30 以上代表市場恐慌",
-        "value": 17,
-        "change": -2.24,
+        "value": 17.35,
+        "change": 2.06,
         "unit": "%",
-        "dir": "down",
-        "asOf": "2026-12-21",
+        "dir": "up",
+        "asOf": "2026-12-22",
         "live": false,
         "source": "CBOE",
         "bigMove": false,
         "series": [
-          19.46,
           17.49,
           18.7,
           19.3,
@@ -884,18 +883,19 @@
           23.77,
           20.38,
           17.39,
-          17
+          17,
+          17.35
         ],
         "note": "",
         "check": {
           "src": "FRED",
           "id": "VIXCLS",
           "status": "ok",
-          "through": "2026-12-18",
+          "through": "2026-12-21",
           "latest": false,
-          "worstDate": "2026-12-14",
-          "yahoo": 24.61,
-          "fred": 24.61,
+          "worstDate": "2026-12-15",
+          "yahoo": 25.4,
+          "fred": 25.4,
           "diff": 0,
           "diffUnit": "%",
           "tol": 2
@@ -905,7 +905,7 @@
           "id": ".VIX",
           "status": "ok",
           "viaPrev": true,
-          "cnbc": 17,
+          "cnbc": 17.35,
           "cnbcChange": null,
           "valueDiff": 0,
           "diffUnit": "%"
@@ -917,15 +917,14 @@
         "symbol": "^TNX",
         "hint": "買美國 10 年期公債每年可拿到的報酬率,是全球房貸、企業借款與股票估值的基準。1bp(基點)= 0.01%",
         "value": 5.02,
-        "change": 4,
+        "change": 0,
         "unit": "bp",
-        "dir": "up",
-        "asOf": "2026-12-21",
+        "dir": "flat",
+        "asOf": "2026-12-22",
         "live": false,
         "source": "美國財政部",
         "bigMove": false,
         "series": [
-          4.86,
           4.88,
           4.98,
           5.1,
@@ -954,6 +953,7 @@
           4.9,
           4.99,
           4.98,
+          5.02,
           5.02
         ],
         "note": "",
@@ -961,11 +961,11 @@
           "src": "FRED",
           "id": "DGS10",
           "status": "ok",
-          "through": "2026-12-18",
+          "through": "2026-12-21",
           "latest": false,
-          "worstDate": "2026-12-14",
-          "yahoo": 4.86,
-          "fred": 4.86,
+          "worstDate": "2026-12-15",
+          "yahoo": 4.84,
+          "fred": 4.84,
           "diff": 0,
           "diffUnit": "bp",
           "tol": 6
@@ -973,9 +973,9 @@
         "check2": {
           "src": "CNBC",
           "id": "US10Y",
-          "cnbc": 5.02,
-          "cnbcChange": 0.2196,
-          "valueDiff": 0,
+          "cnbc": 5.024,
+          "cnbcChange": 0.2594,
+          "valueDiff": 0.4,
           "diffUnit": "bp",
           "status": "ok"
         },
@@ -986,15 +986,14 @@
         "symbol": "^TYX",
         "hint": "最長天期公債的利率,反映市場對長期通膨與美國財政赤字的擔憂",
         "value": 5.41,
-        "change": 4,
+        "change": 0,
         "unit": "bp",
-        "dir": "up",
-        "asOf": "2026-12-21",
+        "dir": "flat",
+        "asOf": "2026-12-22",
         "live": false,
         "source": "美國財政部",
         "bigMove": false,
         "series": [
-          5.26,
           5.26,
           5.35,
           5.43,
@@ -1023,6 +1022,7 @@
           5.3,
           5.38,
           5.37,
+          5.41,
           5.41
         ],
         "note": "",
@@ -1030,9 +1030,9 @@
           "src": "FRED",
           "id": "DGS30",
           "status": "ok",
-          "through": "2026-12-18",
+          "through": "2026-12-21",
           "latest": false,
-          "worstDate": "2026-12-14",
+          "worstDate": "2026-12-15",
           "yahoo": 5.24,
           "fred": 5.24,
           "diff": 0,
@@ -1042,11 +1042,12 @@
         "check2": {
           "src": "CNBC",
           "id": "US30Y",
-          "cnbc": 5.411,
-          "cnbcChange": -0.1602,
-          "valueDiff": 0.1,
-          "diffUnit": "bp",
-          "status": "ok"
+          "status": "ok",
+          "viaPrev": true,
+          "cnbc": 5.41,
+          "cnbcChange": null,
+          "valueDiff": 0,
+          "diffUnit": "bp"
         },
         "verified": true
       },
@@ -1054,11 +1055,11 @@
         "name": "美元指數(DXY)",
         "symbol": "DX-Y.NYB",
         "hint": "美元對歐元、日圓等 6 種主要貨幣的強弱。上升=美元走強,資金常流出新興市場",
-        "value": 106.2,
-        "change": 0.04,
+        "value": 106.33,
+        "change": 0.16,
         "unit": "%",
         "dir": "up",
-        "asOf": "2026-12-22",
+        "asOf": "2026-12-23",
         "live": true,
         "source": "Yahoo",
         "bigMove": false,
@@ -1092,17 +1093,17 @@
           106.05,
           106.29,
           106.16,
-          106.2
+          106.33
         ],
         "note": "",
         "check2": {
           "src": "CNBC",
           "id": ".DXY",
-          "cnbc": 106.21,
-          "cnbcChange": 0.05,
-          "valueDiff": 0.01,
+          "cnbc": 106.329,
+          "cnbcChange": 0.21,
+          "valueDiff": 0,
           "diffUnit": "%",
-          "changeDiff": 0.01,
+          "changeDiff": 0.05,
           "status": "ok"
         },
         "verified": true
@@ -1112,16 +1113,15 @@
       {
         "name": "布蘭特原油",
         "symbol": "BZ=F",
-        "value": 90.36,
-        "change": -0.28,
+        "value": 88.93,
+        "change": -5.29,
         "unit": "%",
         "dir": "flat",
-        "asOf": "2026-12-22",
+        "asOf": "2026-12-23",
         "live": true,
         "source": "Yahoo",
         "bigMove": false,
         "series": [
-          91.49,
           92.76,
           95.82,
           95.84,
@@ -1150,7 +1150,8 @@
           89.66,
           90.02,
           90.61,
-          90.36
+          93.9,
+          88.93
         ],
         "note": "",
         "contract": "Brent Crude Oil Last Day Financ",
@@ -1159,30 +1160,29 @@
         "check2": {
           "src": "CNBC",
           "id": "@LCO.1",
-          "cnbc": 92.51,
-          "cnbcChange": 2.1,
-          "valueDiff": 2.32,
+          "cnbc": 91.24,
+          "cnbcChange": -2.83,
+          "valueDiff": 2.53,
           "diffUnit": "%",
-          "changeDiff": 2.38,
+          "changeDiff": 2.46,
           "status": "mismatch"
         },
         "rollover": true,
-        "rolloverReason": "與 CNBC 近月報價差 2.32%(CNBC 92.51),疑似 Yahoo 已換到下個月合約",
+        "rolloverReason": "與 CNBC 近月報價差 2.53%(CNBC 91.24),疑似 Yahoo 已換到下個月合約",
         "verified": false
       },
       {
         "name": "WTI原油",
         "symbol": "CL=F",
-        "value": 83.27,
-        "change": 1.62,
+        "value": 81.97,
+        "change": -2.81,
         "unit": "%",
-        "dir": "up",
-        "asOf": "2026-12-22",
+        "dir": "down",
+        "asOf": "2026-12-23",
         "live": true,
         "source": "Yahoo",
         "bigMove": false,
         "series": [
-          86.04,
           86.53,
           88.74,
           88.56,
@@ -1211,7 +1211,8 @@
           81.51,
           81.25,
           81.94,
-          83.27
+          84.34,
+          81.97
         ],
         "note": "",
         "contract": "Crude Oil Feb 27",
@@ -1220,11 +1221,11 @@
         "check2": {
           "src": "CNBC",
           "id": "@CL.1",
-          "cnbc": 83.29,
-          "cnbcChange": 1.98,
-          "valueDiff": 0.02,
+          "cnbc": 81.98,
+          "cnbcChange": -2.8,
+          "valueDiff": 0.01,
           "diffUnit": "%",
-          "changeDiff": 0.36,
+          "changeDiff": 0.01,
           "status": "ok"
         },
         "verified": true
@@ -1232,16 +1233,15 @@
       {
         "name": "黃金",
         "symbol": "GC=F",
-        "value": 3595.4,
-        "change": -1.11,
+        "value": 3616.1,
+        "change": 0.24,
         "unit": "%",
-        "dir": "down",
-        "asOf": "2026-12-22",
+        "dir": "up",
+        "asOf": "2026-12-23",
         "live": true,
         "source": "Yahoo",
         "bigMove": false,
         "series": [
-          4030.2,
           4000.5,
           3885.3,
           3886.3,
@@ -1270,7 +1270,8 @@
           3734.6,
           3677.9,
           3635.9,
-          3595.4
+          3607.3,
+          3616.1
         ],
         "note": "",
         "contract": "Gold Feb 27",
@@ -1279,9 +1280,9 @@
         "check2": {
           "src": "CNBC",
           "id": "@GC.1",
-          "cnbc": 3594.8,
-          "cnbcChange": -1.13,
-          "valueDiff": 0.02,
+          "cnbc": 3616.6,
+          "cnbcChange": 0.26,
+          "valueDiff": 0.01,
           "diffUnit": "%",
           "changeDiff": 0.02,
           "status": "ok"
@@ -1291,16 +1292,15 @@
       {
         "name": "白銀",
         "symbol": "SI=F",
-        "value": 41.045,
-        "change": -2.1,
+        "value": 41.465,
+        "change": 1.19,
         "unit": "%",
-        "dir": "down",
-        "asOf": "2026-12-22",
+        "dir": "up",
+        "asOf": "2026-12-23",
         "live": true,
         "source": "Yahoo",
         "bigMove": false,
         "series": [
-          51.101,
           51.881,
           49.972,
           49.031,
@@ -1329,7 +1329,8 @@
           43.322,
           42.746,
           41.925,
-          41.045
+          40.977,
+          41.465
         ],
         "note": "",
         "contract": "Silver Mar 27",
@@ -1338,11 +1339,11 @@
         "check2": {
           "src": "CNBC",
           "id": "@SI.1",
-          "cnbc": 41.045,
-          "cnbcChange": -2.98,
-          "valueDiff": 0,
+          "cnbc": 41.47,
+          "cnbcChange": 0.3,
+          "valueDiff": 0.01,
           "diffUnit": "%",
-          "changeDiff": 0.88,
+          "changeDiff": 0.89,
           "status": "mismatch"
         },
         "verified": false
@@ -1351,16 +1352,15 @@
         "name": "銅",
         "symbol": "HG=F",
         "hint": "用途廣泛的工業原料,價格常反映全球景氣,有「銅博士」之稱(單位:美元/磅)",
-        "value": 5.427,
-        "change": 0.2,
+        "value": 5.454,
+        "change": 1.22,
         "unit": "%",
         "dir": "up",
-        "asOf": "2026-12-22",
+        "asOf": "2026-12-23",
         "live": true,
         "source": "Yahoo",
         "bigMove": false,
         "series": [
-          6.22,
           6.274,
           6.182,
           6.08,
@@ -1389,7 +1389,8 @@
           5.411,
           5.383,
           5.416,
-          5.427
+          5.389,
+          5.454
         ],
         "note": "",
         "contract": "Copper Mar 27",
@@ -1398,28 +1399,26 @@
         "check2": {
           "src": "CNBC",
           "id": "@HG.1",
-          "cnbc": 5.427,
-          "cnbcChange": -1.01,
+          "cnbc": 5.454,
+          "cnbcChange": null,
           "valueDiff": 0,
           "diffUnit": "%",
-          "changeDiff": 1.21,
-          "status": "mismatch"
+          "status": "ok"
         },
-        "verified": false
+        "verified": true
       },
       {
         "name": "天然氣",
         "symbol": "NG=F",
-        "value": 3.57,
-        "change": 2.03,
+        "value": 3.166,
+        "change": -11.54,
         "unit": "%",
-        "dir": "up",
-        "asOf": "2026-12-22",
+        "dir": "flat",
+        "asOf": "2026-12-23",
         "live": true,
         "source": "Yahoo",
         "bigMove": false,
         "series": [
-          3.296,
           3.215,
           3.34,
           3.23,
@@ -1448,7 +1447,8 @@
           3.607,
           3.571,
           3.499,
-          3.57
+          3.579,
+          3.166
         ],
         "note": "",
         "contract": "Natural Gas Jan 27",
@@ -1457,30 +1457,31 @@
         "check2": {
           "src": "CNBC",
           "id": "@NG.1",
-          "cnbc": 3.568,
-          "cnbcChange": 1.97,
-          "valueDiff": 0.06,
+          "cnbc": 3.528,
+          "cnbcChange": -1.42,
+          "valueDiff": 10.26,
           "diffUnit": "%",
-          "changeDiff": 0.06,
-          "status": "ok"
+          "changeDiff": 10.12,
+          "status": "mismatch"
         },
-        "verified": true
+        "rollover": true,
+        "rolloverReason": "與 CNBC 近月報價差 10.26%(CNBC 3.528),疑似 Yahoo 已換到下個月合約",
+        "verified": false
       }
     ],
     "crypto": [
       {
         "name": "比特幣",
         "symbol": "BTC-USD",
-        "value": 45129,
-        "change": 1.14,
+        "value": 47207,
+        "change": 1.58,
         "unit": "%",
         "dir": "up",
-        "asOf": "2026-12-22",
+        "asOf": "2026-12-23",
         "live": true,
         "source": "Yahoo",
         "bigMove": false,
         "series": [
-          61211,
           59748,
           60378,
           60495,
@@ -1509,31 +1510,32 @@
           47047,
           46406,
           44984,
-          45129
+          47984,
+          47207
         ],
         "note": "",
         "check": {
           "src": "FRED",
           "id": "CBBTCUSD",
           "status": "mismatch",
-          "through": "2026-12-21",
+          "through": "2026-12-22",
           "latest": false,
-          "worstDate": "2026-12-20",
-          "yahoo": 46406.3281,
-          "fred": 44995.99,
-          "diff": 3.13,
+          "worstDate": "2026-12-21",
+          "yahoo": 44984.3203,
+          "fred": 47976.41,
+          "diff": 6.24,
           "diffUnit": "%",
           "tol": 3
         },
         "check2": {
           "src": "CNBC",
           "id": "BTC.CM=",
-          "cnbc": 45133.2,
-          "cnbcChange": 1.14,
-          "valueDiff": 0.01,
+          "cnbc": 47196.96,
+          "cnbcChange": 1.58,
+          "valueDiff": 0.02,
           "diffUnit": "%",
-          "changeDiff": 0.82,
-          "changeFrom": 0.32,
+          "changeDiff": 3.2,
+          "changeFrom": -1.62,
           "changeAdopted": true,
           "status": "ok"
         },
@@ -1542,16 +1544,15 @@
       {
         "name": "以太幣",
         "symbol": "ETH-USD",
-        "value": 1461.88,
-        "change": -0.4,
+        "value": 1519.26,
+        "change": 0.82,
         "unit": "%",
-        "dir": "down",
-        "asOf": "2026-12-22",
+        "dir": "up",
+        "asOf": "2026-12-23",
         "live": true,
         "source": "Yahoo",
         "bigMove": false,
         "series": [
-          1708.85,
           1677.69,
           1690.77,
           1687.74,
@@ -1580,31 +1581,32 @@
           1563.36,
           1540.16,
           1485.67,
-          1461.88
+          1545.01,
+          1519.26
         ],
         "note": "",
         "check": {
           "src": "FRED",
           "id": "CBETHUSD",
           "status": "mismatch",
-          "through": "2026-12-21",
+          "through": "2026-12-22",
           "latest": false,
-          "worstDate": "2026-12-17",
-          "yahoo": 1435.2389,
-          "fred": 1514.88,
-          "diff": 5.26,
+          "worstDate": "2026-12-21",
+          "yahoo": 1485.674,
+          "fred": 1544.87,
+          "diff": 3.83,
           "diffUnit": "%",
           "tol": 3
         },
         "check2": {
           "src": "CNBC",
           "id": "ETH.CM=",
-          "cnbc": 1461.52,
-          "cnbcChange": -0.4,
-          "valueDiff": 0.02,
+          "cnbc": 1519.27,
+          "cnbcChange": 0.82,
+          "valueDiff": 0,
           "diffUnit": "%",
-          "changeDiff": 1.2,
-          "changeFrom": -1.6,
+          "changeDiff": 2.49,
+          "changeFrom": -1.67,
           "changeAdopted": true,
           "status": "ok"
         },
@@ -1615,16 +1617,15 @@
       {
         "name": "美元兌台幣(USD/TWD)",
         "symbol": "TWD=X",
-        "value": 33.111,
-        "change": 0.3,
+        "value": 33.046,
+        "change": -0.13,
         "unit": "%",
-        "dir": "up",
-        "asOf": "2026-12-22",
+        "dir": "down",
+        "asOf": "2026-12-23",
         "live": true,
         "source": "Yahoo",
         "bigMove": false,
         "series": [
-          32.954,
           32.862,
           32.939,
           32.876,
@@ -1653,7 +1654,8 @@
           33.067,
           33.099,
           33.104,
-          33.111
+          33.016,
+          33.046
         ],
         "note": "",
         "check": {
@@ -1672,12 +1674,12 @@
         "check2": {
           "src": "CNBC",
           "id": "TWD=",
-          "cnbc": 33.112,
-          "cnbcChange": 0.3,
+          "cnbc": 33.047,
+          "cnbcChange": -0.1299,
           "valueDiff": 0,
           "diffUnit": "%",
-          "changeDiff": 0.28,
-          "changeFrom": 0.02,
+          "changeDiff": 0.22,
+          "changeFrom": 0.09,
           "changeAdopted": true,
           "status": "ok"
         },
@@ -1686,16 +1688,15 @@
       {
         "name": "美元兌日圓(USD/JPY)",
         "symbol": "JPY=X",
-        "value": 161.67,
-        "change": -0.01,
+        "value": 161.77,
+        "change": 0.05,
         "unit": "%",
-        "dir": "down",
-        "asOf": "2026-12-22",
+        "dir": "up",
+        "asOf": "2026-12-23",
         "live": true,
         "source": "Yahoo",
         "bigMove": false,
         "series": [
-          158.71,
           159.73,
           159.88,
           159.78,
@@ -1724,7 +1725,8 @@
           162.14,
           161.5,
           161.69,
-          161.67
+          161.69,
+          161.77
         ],
         "note": "",
         "check": {
@@ -1743,10 +1745,11 @@
         "check2": {
           "src": "CNBC",
           "id": "JPY=",
-          "cnbc": 161.65,
-          "cnbcChange": null,
+          "cnbc": 161.76,
+          "cnbcChange": 0.06,
           "valueDiff": 0.01,
           "diffUnit": "%",
+          "changeDiff": 0.01,
           "status": "ok"
         },
         "verified": true
@@ -1754,16 +1757,15 @@
       {
         "name": "歐元兌美元(EUR/USD)",
         "symbol": "EURUSD=X",
-        "value": 1.0693,
-        "change": -0.07,
+        "value": 1.068,
+        "change": -0.25,
         "unit": "%",
         "dir": "down",
-        "asOf": "2026-12-22",
+        "asOf": "2026-12-23",
         "live": true,
         "source": "Yahoo",
         "bigMove": false,
         "series": [
-          1.1169,
           1.1095,
           1.105,
           1.1025,
@@ -1792,7 +1794,8 @@
           1.0672,
           1.0731,
           1.0681,
-          1.0693
+          1.0707,
+          1.068
         ],
         "note": "",
         "check": {
@@ -1811,13 +1814,11 @@
         "check2": {
           "src": "CNBC",
           "id": "EUR=",
-          "cnbc": 1.0689,
-          "cnbcChange": -0.0748,
+          "cnbc": 1.0676,
+          "cnbcChange": -0.2056,
           "valueDiff": 0.04,
           "diffUnit": "%",
-          "changeDiff": 0.19,
-          "changeFrom": 0.12,
-          "changeAdopted": true,
+          "changeDiff": 0.04,
           "status": "ok"
         },
         "verified": true
@@ -1825,16 +1826,15 @@
       {
         "name": "美元兌人民幣(USD/CNY)",
         "symbol": "CNY=X",
-        "value": 6.6943,
-        "change": -0.02,
+        "value": 6.6929,
+        "change": -0.06,
         "unit": "%",
         "dir": "down",
-        "asOf": "2026-12-22",
+        "asOf": "2026-12-23",
         "live": true,
         "source": "Yahoo",
         "bigMove": false,
         "series": [
-          6.6703,
           6.6703,
           6.6704,
           6.671,
@@ -1863,7 +1863,8 @@
           6.711,
           6.7052,
           6.7052,
-          6.6943
+          6.7052,
+          6.6929
         ],
         "note": "",
         "check": {
@@ -1882,12 +1883,12 @@
         "check2": {
           "src": "CNBC",
           "id": "CNY=",
-          "cnbc": 6.7046,
-          "cnbcChange": -0.0209,
-          "valueDiff": 0.15,
+          "cnbc": 6.7024,
+          "cnbcChange": -0.0611,
+          "valueDiff": 0.14,
           "diffUnit": "%",
-          "changeDiff": 0.14,
-          "changeFrom": -0.16,
+          "changeDiff": 0.12,
+          "changeFrom": -0.18,
           "changeAdopted": true,
           "status": "ok"
         },
@@ -1905,7 +1906,7 @@
       "change": 0,
       "unit": "%",
       "dir": "flat",
-      "period": "2026-12-21",
+      "period": "2026-12-23",
       "freq": "daily",
       "series": [
         4,
@@ -1954,8 +1955,8 @@
         4,
         4,
         4,
-        4,
-        4,
+        4.25,
+        4.25,
         4.25,
         4.25,
         4.25,
@@ -1975,15 +1976,14 @@
       "name": "美債2年期殖利率",
       "id": "DGS2",
       "group": "貨幣政策",
-      "value": 4.81,
+      "value": 4.86,
       "prev": 4.81,
-      "change": 0,
+      "change": 0.05,
       "unit": "%",
-      "dir": "flat",
-      "period": "2026-12-18",
+      "dir": "up",
+      "period": "2026-12-21",
       "freq": "daily",
       "series": [
-        4.85,
         4.87,
         4.81,
         4.92,
@@ -2042,7 +2042,8 @@
         4.67,
         4.71,
         4.81,
-        4.81
+        4.81,
+        4.86
       ],
       "hint": "美國政府借 2 年期的利率。市場預期聯準會會升息它就先漲、預期降息就先跌,是猜測央行動向的風向球。"
     },
@@ -2050,15 +2051,14 @@
       "name": "10年-2年期利差",
       "id": "T10Y2Y",
       "group": "貨幣政策",
-      "value": 0.16,
-      "prev": 0.17,
-      "change": -0.01,
+      "value": 0.17,
+      "prev": 0.16,
+      "change": 0.01,
       "unit": "%",
-      "dir": "down",
-      "period": "2026-12-21",
+      "dir": "up",
+      "period": "2026-12-22",
       "freq": "daily",
       "series": [
-        0.31,
         0.36,
         0.32,
         0.37,
@@ -2117,7 +2117,8 @@
         0.19,
         0.18,
         0.17,
-        0.16
+        0.16,
+        0.17
       ],
       "hint": "10 年期減 2 年期公債殖利率。正常時長天期利率較高(正值);變負值稱為「倒掛」,過去常出現在經濟衰退之前。"
     },
@@ -2126,14 +2127,13 @@
       "id": "T10Y3M",
       "group": "貨幣政策",
       "value": 0.57,
-      "prev": 0.56,
-      "change": 0.01,
+      "prev": 0.57,
+      "change": 0,
       "unit": "%",
-      "dir": "up",
-      "period": "2026-12-21",
+      "dir": "flat",
+      "period": "2026-12-22",
       "freq": "daily",
       "series": [
-        0.94,
         0.93,
         0.96,
         1.01,
@@ -2192,6 +2192,7 @@
         0.51,
         0.59,
         0.56,
+        0.57,
         0.57
       ],
       "hint": "10 年期減 3 個月期公債殖利率,另一種衰退訊號。紐約聯準銀行用它推估未來一年衰退機率,負值代表風險升高。"
@@ -2200,15 +2201,14 @@
       "name": "10年期實質利率",
       "id": "DFII10",
       "group": "貨幣政策",
-      "value": 2.84,
-      "prev": 2.86,
-      "change": -0.02,
+      "value": 2.87,
+      "prev": 2.84,
+      "change": 0.03,
       "unit": "%",
-      "dir": "down",
-      "period": "2026-12-18",
+      "dir": "up",
+      "period": "2026-12-21",
       "freq": "daily",
       "series": [
-        2.76,
         2.85,
         2.83,
         2.9,
@@ -2267,7 +2267,8 @@
         2.77,
         2.81,
         2.86,
-        2.84
+        2.84,
+        2.87
       ],
       "hint": "扣掉通膨後的 10 年期利率(取自抗通膨公債 TIPS)。代表「真正的」借錢成本;上升時黃金和科技成長股通常承壓。"
     },
@@ -2314,15 +2315,14 @@
       "name": "M2貨幣供給年增率",
       "id": "M2SL",
       "group": "貨幣政策",
-      "value": 5.9,
-      "prev": 5.7,
-      "change": 0.2,
+      "value": 6.2,
+      "prev": 5.9,
+      "change": 0.3,
       "unit": "%",
       "dir": "up",
-      "period": "2026-10",
+      "period": "2026-11",
       "freq": "monthly",
       "series": [
-        3.4,
         3.4,
         3.4,
         3.3,
@@ -2345,7 +2345,8 @@
         5.4,
         5.6,
         5.7,
-        5.9
+        5.9,
+        6.2
       ],
       "hint": "市面上的錢有多少(現金、存款、貨幣基金等)比一年前增加幾 %。成長快=資金充沛,有利資產價格,但也可能推升通膨。"
     },
@@ -2548,15 +2549,14 @@
       "name": "5年期通膨預期",
       "id": "T5YIE",
       "group": "通膨",
-      "value": 2.13,
+      "value": 2.16,
       "prev": 2.13,
-      "change": 0,
+      "change": 0.03,
       "unit": "%",
-      "dir": "flat",
-      "period": "2026-12-21",
+      "dir": "up",
+      "period": "2026-12-22",
       "freq": "daily",
       "series": [
-        2.33,
         2.34,
         2.33,
         2.34,
@@ -2615,7 +2615,8 @@
         2.07,
         2.11,
         2.13,
-        2.13
+        2.13,
+        2.16
       ],
       "hint": "債市投資人預期未來 5 年平均通膨多少(普通公債與抗通膨公債的殖利率差)。升高代表市場擔心通膨,聯準會很重視。"
     },
@@ -3083,15 +3084,14 @@
       "name": "高收益債利差",
       "id": "BAMLH0A0HYM2",
       "group": "金融壓力",
-      "value": 3.65,
-      "prev": 3.71,
-      "change": -0.06,
+      "value": 3.57,
+      "prev": 3.65,
+      "change": -0.08,
       "unit": "%",
       "dir": "down",
-      "period": "2026-12-18",
+      "period": "2026-12-21",
       "freq": "daily",
       "series": [
-        3.02,
         3.08,
         3.12,
         3.24,
@@ -3150,7 +3150,8 @@
         3.91,
         3.89,
         3.71,
-        3.65
+        3.65,
+        3.57
       ],
       "hint": "債券利差=公司債殖利率減同天期公債殖利率,是投資人借錢給企業要求多拿的「風險補償」。這裡看信用較差的「高收益債(垃圾債)」:利差擴大=市場擔心企業倒債,常伴隨股市下跌。"
     },
@@ -3158,15 +3159,14 @@
       "name": "投資級債利差",
       "id": "BAMLC0A0CM",
       "group": "金融壓力",
-      "value": 0.97,
-      "prev": 0.99,
-      "change": -0.02,
+      "value": 0.96,
+      "prev": 0.97,
+      "change": -0.01,
       "unit": "%",
       "dir": "down",
-      "period": "2026-12-18",
+      "period": "2026-12-21",
       "freq": "daily",
       "series": [
-        0.83,
         0.84,
         0.84,
         0.86,
@@ -3225,7 +3225,8 @@
         1.03,
         1.03,
         0.99,
-        0.97
+        0.97,
+        0.96
       ],
       "hint": "信用評等較好的「投資級」公司債,比公債多出的殖利率。比高收益債穩定;連它都明顯擴大,代表市場壓力已擴散。"
     },
@@ -3270,8 +3271,8 @@
     }
   ],
   "calendar": {
-    "from": "2026-12-22",
-    "to": "2026-12-29",
+    "from": "2026-12-23",
+    "to": "2026-12-30",
     "tz": "Asia/Taipei",
     "nasdaqOffset": -1,
     "calibrated": false,
@@ -3279,37 +3280,37 @@
       "start": "2027-01-26",
       "end": "2027-01-27",
       "sep": false,
-      "daysToDecision": 36,
+      "daysToDecision": 35,
       "decisionTpe": "01-28 03:00"
     },
     "events": [],
     "earnings": [],
     "warnings": [
       "經濟日曆 2026-12-22 抓取失敗:HTTP 503",
-      "經濟日曆 2026-12-21 抓取失敗:HTTP 503",
       "經濟日曆 2026-12-23 抓取失敗:HTTP 503",
-      "經濟日曆 2026-12-25 抓取失敗:HTTP 503",
-      "經濟日曆 2026-12-26 抓取失敗:HTTP 503",
       "經濟日曆 2026-12-24 抓取失敗:HTTP 503",
+      "經濟日曆 2026-12-26 抓取失敗:HTTP 503",
       "經濟日曆 2026-12-27 抓取失敗:HTTP 503",
+      "經濟日曆 2026-12-25 抓取失敗:HTTP 503",
       "經濟日曆 2026-12-28 抓取失敗:HTTP 503",
-      "經濟日曆 2026-12-30 抓取失敗:HTTP 503",
       "經濟日曆 2026-12-29 抓取失敗:HTTP 503",
+      "經濟日曆 2026-12-30 抓取失敗:HTTP 503",
+      "經濟日曆 2026-12-31 抓取失敗:HTTP 503",
       "無法用初領失業金校準 Nasdaq 日期偏移,沿用預設 -1 天",
-      "財報日曆 2026-12-22 抓取失敗:HTTP 503",
-      "財報日曆 2026-12-21 抓取失敗:HTTP 503",
       "財報日曆 2026-12-23 抓取失敗:HTTP 503",
-      "財報日曆 2026-12-25 抓取失敗:HTTP 503",
       "財報日曆 2026-12-24 抓取失敗:HTTP 503",
+      "財報日曆 2026-12-22 抓取失敗:HTTP 503",
       "財報日曆 2026-12-26 抓取失敗:HTTP 503",
+      "財報日曆 2026-12-25 抓取失敗:HTTP 503",
       "財報日曆 2026-12-27 抓取失敗:HTTP 503",
-      "財報日曆 2026-12-28 抓取失敗:HTTP 503"
+      "財報日曆 2026-12-28 抓取失敗:HTTP 503",
+      "財報日曆 2026-12-29 抓取失敗:HTTP 503"
     ]
   },
   "risk": {
-    "score": 41.4,
+    "score": 38.1,
     "zone": "risk-off",
-    "asOf": "2026-12-21",
+    "asOf": "2026-12-22",
     "zones": {
       "on": 62,
       "onExit": 55,
@@ -3321,44 +3322,39 @@
         "key": "vix",
         "name": "波動恐慌",
         "weight": 25,
-        "score": 57.6,
-        "detail": "VIX 17,近一年第 41 百分位"
+        "score": 54.1,
+        "detail": "VIX 17.35,近一年第 46 百分位"
       },
       {
         "key": "credit",
         "name": "信用壓力",
         "weight": 25,
-        "score": 24.9,
-        "detail": "高收益債利差 3.65%,近一年第 95 百分位"
+        "score": 27.3,
+        "detail": "高收益債利差 3.57%,近一年第 93 百分位"
       },
       {
         "key": "momentum",
         "name": "股市動能",
         "weight": 25,
-        "score": 44.8,
-        "detail": "標普500 距 50 日均線 -1.1%;費城半導體 +0.1%"
+        "score": 33.1,
+        "detail": "標普500 距 50 日均線 -1.4%;費城半導體 -4%"
       },
       {
         "key": "haven",
         "name": "避險需求",
         "weight": 15,
-        "score": 34.7,
-        "detail": "近 20 日標普500 減黃金報酬 +2.9 個百分點;美元指數 +2.3%"
+        "score": 33.2,
+        "detail": "近 20 日標普500 減黃金報酬 +2.3 個百分點;美元指數 +2.3%"
       },
       {
         "key": "curve",
         "name": "殖利率曲線",
         "weight": 10,
-        "score": 44,
-        "detail": "10年-2年期利差 0.16%"
+        "score": 44.7,
+        "detail": "10年-2年期利差 0.17%"
       }
     ],
     "history": [
-      {
-        "d": "2026-09-28",
-        "s": 56.2,
-        "z": "risk-on"
-      },
       {
         "d": "2026-09-29",
         "s": 55.9,
@@ -3651,7 +3647,12 @@
       },
       {
         "d": "2026-12-21",
-        "s": 41.4,
+        "s": 42,
+        "z": "risk-off"
+      },
+      {
+        "d": "2026-12-22",
+        "s": 38.1,
         "z": "risk-off"
       }
     ]
@@ -3663,513 +3664,506 @@
       "m1": "近一月"
     },
     "us": {
-      "asOf": "2026-12-21",
+      "asOf": "2026-12-22",
       "source": "Yahoo Finance(CNBC 核對)",
       "items": [
         {
           "symbol": "XLK",
           "name": "科技",
-          "value": 168.59,
-          "asOf": "2026-12-21",
+          "value": 164.74,
+          "asOf": "2026-12-22",
           "live": false,
-          "d1": 0.19,
-          "w1": 10.05,
-          "m1": 3.82,
+          "d1": -2.28,
+          "w1": 8.38,
+          "m1": 4.87,
           "check2": {
             "src": "CNBC",
             "id": "XLK",
-            "cnbc": 168.59,
-            "cnbcChange": 0.34,
+            "cnbc": 164.74,
+            "cnbcChange": -2.28,
             "valueDiff": 0,
             "diffUnit": "%",
-            "changeDiff": 0.15,
+            "changeDiff": 0,
             "status": "ok"
           }
         },
         {
           "symbol": "SMH",
           "name": "半導體",
-          "value": 465.93,
-          "asOf": "2026-12-21",
+          "value": 443.85,
+          "asOf": "2026-12-22",
           "live": false,
-          "d1": -0.99,
-          "w1": 12.3,
-          "m1": 1.25,
+          "d1": -4.74,
+          "w1": 8.37,
+          "m1": 4.01,
           "check2": {
             "src": "CNBC",
             "id": "SMH",
-            "cnbc": 465.93,
-            "cnbcChange": -0.73,
+            "cnbc": 443.85,
+            "cnbcChange": -4.74,
             "valueDiff": 0,
             "diffUnit": "%",
-            "changeDiff": 0.26,
-            "status": "mismatch"
+            "changeDiff": 0,
+            "status": "ok"
           }
         },
         {
           "symbol": "XLC",
           "name": "通訊服務",
-          "value": 115.23,
-          "asOf": "2026-12-21",
+          "value": 116.23,
+          "asOf": "2026-12-22",
           "live": false,
-          "d1": 1.09,
-          "w1": 5.86,
-          "m1": 11.23,
+          "d1": 0.87,
+          "w1": 7.61,
+          "m1": 11.28,
           "check2": {
             "src": "CNBC",
             "id": "XLC",
-            "cnbc": 115.23,
-            "cnbcChange": 1.42,
+            "cnbc": 116.23,
+            "cnbcChange": 0.87,
             "valueDiff": 0,
             "diffUnit": "%",
-            "changeDiff": 0.33,
-            "status": "mismatch"
+            "changeDiff": 0,
+            "status": "ok"
           }
         },
         {
           "symbol": "XLY",
           "name": "非必需消費",
-          "value": 117.54,
-          "asOf": "2026-12-21",
+          "value": 118.08,
+          "asOf": "2026-12-22",
           "live": false,
-          "d1": -0.11,
-          "w1": 1.83,
-          "m1": 0.52,
+          "d1": 0.46,
+          "w1": 3.89,
+          "m1": 0.31,
           "check2": {
             "src": "CNBC",
             "id": "XLY",
-            "cnbc": 117.54,
-            "cnbcChange": 0.12,
+            "cnbc": 118.08,
+            "cnbcChange": 0.46,
             "valueDiff": 0,
             "diffUnit": "%",
-            "changeDiff": 0.23,
-            "status": "mismatch"
+            "changeDiff": 0,
+            "status": "ok"
           }
         },
         {
           "symbol": "XLF",
           "name": "金融",
-          "value": 54.95,
-          "asOf": "2026-12-21",
+          "value": 55.25,
+          "asOf": "2026-12-22",
           "live": false,
-          "d1": 0.07,
-          "w1": 2.4,
-          "m1": -1.26,
+          "d1": 0.55,
+          "w1": 4.62,
+          "m1": -1.53,
           "check2": {
             "src": "CNBC",
             "id": "XLF",
-            "cnbc": 54.95,
-            "cnbcChange": 0.46,
+            "cnbc": 55.25,
+            "cnbcChange": 0.55,
             "valueDiff": 0,
             "diffUnit": "%",
-            "changeDiff": 0.39,
-            "status": "mismatch"
+            "changeDiff": 0,
+            "status": "ok"
           }
         },
         {
           "symbol": "XLI",
           "name": "工業",
-          "value": 166.75,
-          "asOf": "2026-12-21",
+          "value": 166.44,
+          "asOf": "2026-12-22",
           "live": false,
-          "d1": 0.46,
-          "w1": 2.84,
-          "m1": 2.63,
+          "d1": -0.19,
+          "w1": 4.55,
+          "m1": 2.99,
           "check2": {
             "src": "CNBC",
             "id": "XLI",
-            "cnbc": 166.75,
-            "cnbcChange": 0.79,
+            "cnbc": 166.44,
+            "cnbcChange": -0.19,
             "valueDiff": 0,
             "diffUnit": "%",
-            "changeDiff": 0.33,
-            "status": "mismatch"
+            "changeDiff": 0,
+            "status": "ok"
           }
         },
         {
           "symbol": "XLV",
           "name": "醫療保健",
-          "value": 178.06,
-          "asOf": "2026-12-21",
+          "value": 178.54,
+          "asOf": "2026-12-22",
           "live": false,
-          "d1": 0.01,
-          "w1": -0.19,
-          "m1": -0.76,
+          "d1": 0.27,
+          "w1": 1.51,
+          "m1": -3.35,
           "check2": {
             "src": "CNBC",
             "id": "XLV",
-            "cnbc": 178.06,
-            "cnbcChange": 0.41,
+            "cnbc": 178.54,
+            "cnbcChange": 0.27,
             "valueDiff": 0,
             "diffUnit": "%",
-            "changeDiff": 0.4,
-            "status": "mismatch"
+            "changeDiff": 0,
+            "status": "ok"
           }
         },
         {
           "symbol": "XLP",
           "name": "必需消費",
-          "value": 87.26,
-          "asOf": "2026-12-21",
+          "value": 87.96,
+          "asOf": "2026-12-22",
           "live": false,
-          "d1": -2.11,
-          "w1": -2.01,
-          "m1": -3.45,
+          "d1": 0.8,
+          "w1": 0.07,
+          "m1": -4.27,
           "check2": {
             "src": "CNBC",
             "id": "XLP",
-            "cnbc": 87.26,
-            "cnbcChange": -1.12,
+            "cnbc": 87.96,
+            "cnbcChange": 0.8,
             "valueDiff": 0,
             "diffUnit": "%",
-            "changeDiff": 0.99,
-            "status": "mismatch"
+            "changeDiff": 0,
+            "status": "ok"
           }
         },
         {
           "symbol": "XLE",
           "name": "能源",
-          "value": 60.55,
-          "asOf": "2026-12-21",
+          "value": 61.45,
+          "asOf": "2026-12-22",
           "live": false,
-          "d1": 0.83,
-          "w1": 3.89,
-          "m1": 1.14,
+          "d1": 1.49,
+          "w1": 7.88,
+          "m1": 1.65,
           "check2": {
             "src": "CNBC",
             "id": "XLE",
-            "cnbc": 60.55,
-            "cnbcChange": 1.51,
+            "cnbc": 61.45,
+            "cnbcChange": 1.49,
             "valueDiff": 0,
             "diffUnit": "%",
-            "changeDiff": 0.68,
-            "status": "mismatch"
+            "changeDiff": 0,
+            "status": "ok"
           }
         },
         {
           "symbol": "XLB",
           "name": "原物料",
-          "value": 48.85,
-          "asOf": "2026-12-21",
+          "value": 48.89,
+          "asOf": "2026-12-22",
           "live": false,
-          "d1": -0.22,
-          "w1": -0.51,
-          "m1": -2.1,
+          "d1": 0.08,
+          "w1": 1.85,
+          "m1": -2.55,
           "check2": {
             "src": "CNBC",
             "id": "XLB",
-            "cnbc": 48.85,
-            "cnbcChange": 0.6,
+            "cnbc": 48.89,
+            "cnbcChange": 0.08,
             "valueDiff": 0,
             "diffUnit": "%",
-            "changeDiff": 0.82,
-            "status": "mismatch"
+            "changeDiff": 0,
+            "status": "ok"
           }
         },
         {
           "symbol": "XLU",
           "name": "公用事業",
-          "value": 42.84,
-          "asOf": "2026-12-21",
+          "value": 43.09,
+          "asOf": "2026-12-22",
           "live": false,
-          "d1": -0.3,
-          "w1": 1.64,
-          "m1": -1.11,
+          "d1": 0.58,
+          "w1": 2.86,
+          "m1": -0.71,
           "check2": {
             "src": "CNBC",
             "id": "XLU",
-            "cnbc": 42.84,
-            "cnbcChange": 0.52,
+            "cnbc": 43.09,
+            "cnbcChange": 0.58,
             "valueDiff": 0,
             "diffUnit": "%",
-            "changeDiff": 0.82,
-            "status": "mismatch"
+            "changeDiff": 0,
+            "status": "ok"
           }
         },
         {
           "symbol": "XLRE",
           "name": "房地產",
-          "value": 43.94,
-          "asOf": "2026-12-21",
+          "value": 44.24,
+          "asOf": "2026-12-22",
           "live": false,
-          "d1": -0.81,
-          "w1": 0.92,
-          "m1": 2.42,
+          "d1": 0.68,
+          "w1": 1.68,
+          "m1": 1.79,
           "check2": {
             "src": "CNBC",
             "id": "XLRE",
-            "cnbc": 43.94,
-            "cnbcChange": 0.15,
+            "cnbc": 44.24,
+            "cnbcChange": 0.68,
             "valueDiff": 0,
             "diffUnit": "%",
-            "changeDiff": 0.96,
-            "status": "mismatch"
+            "changeDiff": 0,
+            "status": "ok"
           }
         }
       ]
     },
     "tw": {
-      "asOf": "2026-12-22",
-      "weekBase": "2026-12-15",
-      "monthBase": "2026-11-24",
+      "asOf": "2026-12-23",
+      "weekBase": "2026-12-16",
+      "monthBase": "2026-11-25",
       "source": "臺灣證券交易所",
       "items": [
         {
           "name": "半導體",
-          "value": 1333.76,
-          "d1": -2.23,
-          "w1": 8.02,
-          "m1": -3.76
+          "value": 1278.45,
+          "d1": -4.15,
+          "w1": 1.59,
+          "m1": -3.19
         },
         {
           "name": "電腦及週邊設備",
-          "value": 375.55,
-          "d1": -1.93,
-          "w1": 12.63,
-          "m1": 2.34
+          "value": 364.51,
+          "d1": -2.94,
+          "w1": 4.6,
+          "m1": 5.47
         },
         {
           "name": "光電",
-          "value": 54.27,
-          "d1": -1,
-          "w1": 8.19,
-          "m1": -0.82
+          "value": 51.28,
+          "d1": -5.51,
+          "w1": -2.21,
+          "m1": -1.63
         },
         {
           "name": "通信網路",
-          "value": 235.41,
-          "d1": -2.61,
-          "w1": 2.99,
-          "m1": 7.02
+          "value": 227.01,
+          "d1": -3.57,
+          "w1": -2.78,
+          "m1": 5.36
         },
         {
           "name": "電子零組件",
-          "value": 571.64,
-          "d1": -5.08,
-          "w1": 6.05,
-          "m1": -3.7
+          "value": 531.88,
+          "d1": -6.96,
+          "w1": -5.84,
+          "m1": -7
         },
         {
           "name": "電子通路",
-          "value": 307.72,
-          "d1": 0.2,
-          "w1": 9.6,
-          "m1": 3.37
+          "value": 308.3,
+          "d1": 0.19,
+          "w1": 4.87,
+          "m1": 10.94
         },
         {
           "name": "資訊服務",
-          "value": 292.56,
-          "d1": 1.38,
-          "w1": 12.78,
-          "m1": 25.65
+          "value": 300.54,
+          "d1": 2.73,
+          "w1": 16.01,
+          "m1": 32.54
         },
         {
           "name": "其他電子",
-          "value": 218.35,
-          "d1": -1.73,
-          "w1": 8.36,
-          "m1": -1.92
+          "value": 210.27,
+          "d1": -3.7,
+          "w1": 1.86,
+          "m1": 1.46
         },
         {
           "name": "金融保險",
-          "value": 2946.08,
-          "d1": -1.67,
-          "w1": 1.47,
-          "m1": -13.46
+          "value": 2916.65,
+          "d1": -1,
+          "w1": 0.16,
+          "m1": -8.55
         },
         {
           "name": "航運",
-          "value": 212.09,
-          "d1": -0.21,
-          "w1": 5.58,
-          "m1": 1.94
+          "value": 208.88,
+          "d1": -1.51,
+          "w1": 5.03,
+          "m1": 2.39
         },
         {
           "name": "塑膠",
-          "value": 323.34,
-          "d1": -4.21,
-          "w1": 3.97,
-          "m1": -17.85
+          "value": 315.5,
+          "d1": -2.42,
+          "w1": -2.27,
+          "m1": -12.5
         },
         {
           "name": "化學",
-          "value": 149.3,
-          "d1": -0.23,
-          "w1": 5.85,
-          "m1": -5.43
+          "value": 145.29,
+          "d1": -2.69,
+          "w1": 1.21,
+          "m1": -2
         },
         {
           "name": "生技醫療",
-          "value": 91.84,
-          "d1": 1,
-          "w1": 7.91,
-          "m1": 13.79
+          "value": 95.84,
+          "d1": 4.36,
+          "w1": 11.57,
+          "m1": 25.41
         },
         {
           "name": "鋼鐵",
-          "value": 112.98,
-          "d1": -0.05,
-          "w1": 3.49,
-          "m1": -0.65
+          "value": 112.67,
+          "d1": -0.27,
+          "w1": 2.89,
+          "m1": 3.05
         },
         {
           "name": "汽車",
-          "value": 282.44,
-          "d1": 1.1,
-          "w1": 6.02,
-          "m1": 4.04
+          "value": 278.38,
+          "d1": -1.44,
+          "w1": 3.24,
+          "m1": 5.94
         },
         {
           "name": "電機機械",
-          "value": 475.01,
-          "d1": 0.44,
-          "w1": 17.57,
-          "m1": 15.04
+          "value": 452.85,
+          "d1": -4.67,
+          "w1": 7.94,
+          "m1": 16.63
         },
         {
           "name": "電器電纜",
-          "value": 86.36,
-          "d1": -0.17,
-          "w1": 6.96,
-          "m1": -2.81
+          "value": 85.08,
+          "d1": -1.48,
+          "w1": 2.73,
+          "m1": 3.72
         },
         {
           "name": "水泥",
-          "value": 115.39,
-          "d1": -0.86,
-          "w1": 2.1,
-          "m1": -4.89
+          "value": 114.55,
+          "d1": -0.73,
+          "w1": 1.21,
+          "m1": -2.96
         },
         {
           "name": "食品",
-          "value": 1903.92,
-          "d1": 0.02,
-          "w1": 0.14,
-          "m1": 0.47
+          "value": 1896.34,
+          "d1": -0.4,
+          "w1": 0.59,
+          "m1": 0.01
         },
         {
           "name": "紡織纖維",
-          "value": 488.01,
-          "d1": 0.55,
-          "w1": 5.37,
-          "m1": 3.61
+          "value": 482.29,
+          "d1": -1.17,
+          "w1": 2.53,
+          "m1": 5.6
         },
         {
           "name": "玻璃陶瓷",
-          "value": 123.9,
-          "d1": -1.67,
-          "w1": -1.55,
-          "m1": -16.07
+          "value": 117.13,
+          "d1": -5.46,
+          "w1": -5.79,
+          "m1": -15.37
         },
         {
           "name": "造紙",
-          "value": 226.42,
-          "d1": -0.27,
-          "w1": 1.55,
-          "m1": -4.71
+          "value": 222.8,
+          "d1": -1.6,
+          "w1": -0.12,
+          "m1": -3.35
         },
         {
           "name": "橡膠",
-          "value": 165.95,
-          "d1": -0.33,
-          "w1": -0.11,
-          "m1": -3.78
+          "value": 164.43,
+          "d1": -0.92,
+          "w1": -1.17,
+          "m1": -1.86
         },
         {
           "name": "建材營造",
-          "value": 429.99,
-          "d1": -0.59,
-          "w1": 4.14,
-          "m1": 1.32
+          "value": 428.16,
+          "d1": -0.43,
+          "w1": 3.95,
+          "m1": 4.27
         },
         {
           "name": "觀光餐旅",
-          "value": 92.44,
-          "d1": -0.12,
-          "w1": 1.58,
-          "m1": -2.41
+          "value": 91.82,
+          "d1": -0.67,
+          "w1": 1.44,
+          "m1": -0.66
         },
         {
           "name": "貿易百貨",
-          "value": 212.97,
-          "d1": -0.14,
-          "w1": -0.16,
-          "m1": -3.8
+          "value": 211.31,
+          "d1": -0.78,
+          "w1": -0.17,
+          "m1": -3.41
         },
         {
           "name": "油電燃氣",
-          "value": 100.21,
-          "d1": 0.92,
-          "w1": 4.42,
-          "m1": -6.14
+          "value": 101.75,
+          "d1": 1.54,
+          "w1": 6.68,
+          "m1": -4.88
         },
         {
           "name": "綠能環保",
-          "value": 93.47,
-          "d1": -0.76,
-          "w1": 7.98,
-          "m1": 1.21
+          "value": 92.98,
+          "d1": -0.52,
+          "w1": 4.75,
+          "m1": 6.75
         },
         {
           "name": "數位雲端",
-          "value": 42.24,
-          "d1": 1.64,
-          "w1": 15.47,
-          "m1": 17.96
+          "value": 43.05,
+          "d1": 1.92,
+          "w1": 15.88,
+          "m1": 23.74
         },
         {
           "name": "運動休閒",
-          "value": 51.27,
-          "d1": null,
-          "w1": 5.65,
-          "m1": -0.29
+          "value": 51.44,
+          "d1": 0.33,
+          "w1": 6.68,
+          "m1": 3.33
         },
         {
           "name": "居家生活",
-          "value": 95.75,
-          "d1": -1.11,
-          "w1": 7.95,
-          "m1": 1.06
+          "value": 94.71,
+          "d1": -1.09,
+          "w1": 4.34,
+          "m1": 2.4
         }
       ]
     }
   },
   "failures": [],
   "warnings": [
-    "布蘭特原油 期貨換月(與 CNBC 近月報價差 2.32%(CNBC 92.51),疑似 Yahoo 已換到下個月合約),今日漲跌不可信,只能引用價格",
-    "白銀 與 CNBC 不符:Yahoo 41.045(-2.1%) vs CNBC 41.045(-2.98%),不要引用此項",
-    "銅 與 CNBC 不符:Yahoo 5.427(0.2%) vs CNBC 5.427(-1.01%),不要引用此項",
-    "比特幣 與 FRED 官方數據不符:2026-12-20 Yahoo 46406.3281 vs FRED 44995.99(差 3.13%,容許 3)",
-    "以太幣 與 FRED 官方數據不符:2026-12-17 Yahoo 1435.2389 vs FRED 1514.88(差 5.26%,容許 3)",
+    "櫃買指數 單日 -4.63% 屬大幅波動,且沒有第二來源可核對,引用時請註明「待確認」",
+    "日經225 與 CNBC 不符:Yahoo 60196.63(-2.02%) vs CNBC 60196.63(-1.34%),不要引用此項",
+    "南韓KOSPI 與 CNBC 不符:Yahoo 5223.44(-1.26%) vs CNBC 5223.44(0.97%),不要引用此項",
+    "上證指數 與 CNBC 不符:Yahoo 3578.63(-1.26%) vs CNBC 3578.627(-0.68%),不要引用此項",
+    "布蘭特原油 期貨換月(與 CNBC 近月報價差 2.53%(CNBC 91.24),疑似 Yahoo 已換到下個月合約),今日漲跌不可信,只能引用價格",
+    "白銀 與 CNBC 不符:Yahoo 41.465(1.19%) vs CNBC 41.47(0.3%),不要引用此項",
+    "天然氣 期貨換月(與 CNBC 近月報價差 10.26%(CNBC 3.528),疑似 Yahoo 已換到下個月合約),今日漲跌不可信,只能引用價格",
+    "比特幣 與 FRED 官方數據不符:2026-12-21 Yahoo 44984.3203 vs FRED 47976.41(差 6.24%,容許 3)",
+    "以太幣 與 FRED 官方數據不符:2026-12-21 Yahoo 1485.674 vs FRED 1544.87(差 3.83%,容許 3)",
     "經濟日曆 2026-12-22 抓取失敗:HTTP 503",
-    "經濟日曆 2026-12-21 抓取失敗:HTTP 503",
     "經濟日曆 2026-12-23 抓取失敗:HTTP 503",
-    "經濟日曆 2026-12-25 抓取失敗:HTTP 503",
-    "經濟日曆 2026-12-26 抓取失敗:HTTP 503",
     "經濟日曆 2026-12-24 抓取失敗:HTTP 503",
+    "經濟日曆 2026-12-26 抓取失敗:HTTP 503",
     "經濟日曆 2026-12-27 抓取失敗:HTTP 503",
+    "經濟日曆 2026-12-25 抓取失敗:HTTP 503",
     "經濟日曆 2026-12-28 抓取失敗:HTTP 503",
-    "經濟日曆 2026-12-30 抓取失敗:HTTP 503",
     "經濟日曆 2026-12-29 抓取失敗:HTTP 503",
+    "經濟日曆 2026-12-30 抓取失敗:HTTP 503",
+    "經濟日曆 2026-12-31 抓取失敗:HTTP 503",
     "無法用初領失業金校準 Nasdaq 日期偏移,沿用預設 -1 天",
-    "財報日曆 2026-12-22 抓取失敗:HTTP 503",
-    "財報日曆 2026-12-21 抓取失敗:HTTP 503",
     "財報日曆 2026-12-23 抓取失敗:HTTP 503",
-    "財報日曆 2026-12-25 抓取失敗:HTTP 503",
     "財報日曆 2026-12-24 抓取失敗:HTTP 503",
+    "財報日曆 2026-12-22 抓取失敗:HTTP 503",
     "財報日曆 2026-12-26 抓取失敗:HTTP 503",
+    "財報日曆 2026-12-25 抓取失敗:HTTP 503",
     "財報日曆 2026-12-27 抓取失敗:HTTP 503",
     "財報日曆 2026-12-28 抓取失敗:HTTP 503",
-    "類股 SMH 與 CNBC 不符:Yahoo 465.93(-0.99%) vs CNBC 465.93(-0.73%)",
-    "類股 XLC 與 CNBC 不符:Yahoo 115.23(1.09%) vs CNBC 115.23(1.42%)",
-    "類股 XLY 與 CNBC 不符:Yahoo 117.54(-0.11%) vs CNBC 117.54(0.12%)",
-    "類股 XLF 與 CNBC 不符:Yahoo 54.95(0.07%) vs CNBC 54.95(0.46%)",
-    "類股 XLI 與 CNBC 不符:Yahoo 166.75(0.46%) vs CNBC 166.75(0.79%)",
-    "類股 XLV 與 CNBC 不符:Yahoo 178.06(0.01%) vs CNBC 178.06(0.41%)",
-    "類股 XLP 與 CNBC 不符:Yahoo 87.26(-2.11%) vs CNBC 87.26(-1.12%)",
-    "類股 XLE 與 CNBC 不符:Yahoo 60.55(0.83%) vs CNBC 60.55(1.51%)",
-    "類股 XLB 與 CNBC 不符:Yahoo 48.85(-0.22%) vs CNBC 48.85(0.6%)",
-    "類股 XLU 與 CNBC 不符:Yahoo 42.84(-0.3%) vs CNBC 42.84(0.52%)",
-    "類股 XLRE 與 CNBC 不符:Yahoo 43.94(-0.81%) vs CNBC 43.94(0.15%)"
+    "財報日曆 2026-12-29 抓取失敗:HTTP 503"
   ]
 }
