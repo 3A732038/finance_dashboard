@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "stocks": {
     "sectors": [
       {
@@ -879,7 +879,7 @@
     }
   },
   "day": {
-    "moodNote": "風險溫度計 47.9 分(前一日 44.7),由 Risk-Off 轉為中性。波動恐慌 82.7 分最偏多,VIX 降至 14.82;信用壓力 28.1 分(高收益債利差 3.55%)與避險需求 27.7 分仍偏空。美中休戰延長、AI 需求支撐美股,但川普稱將簽署晶片出口法案,需留意。部分數據來源不一致,已略過。",
+    "moodNote": "今日休市,行情沿用 12/24 收盤。風險溫度計 47.9 分(前一日 44.7),維持中性,以VIX偏低支撐、信用與避險分項偏空互抵。休市期間焦點在晶片出口管制法案:中國商務部12/25表態將「堅決採取反制措施」,川普稱會簽但尚未簽署;荷莫茲海峽油輪遇襲消息續增。下週為年終與元旦假期,留意法案簽署與中方反制動向。部分數據來源不一致,已略過。",
     "market": {
       "indices": [
         {
@@ -1195,10 +1195,9 @@
             "src": "CNBC",
             "id": ".SOX",
             "cnbc": 9743.253,
-            "cnbcChange": -0.9,
+            "cnbcChange": null,
             "valueDiff": 0,
             "diffUnit": "%",
-            "changeDiff": 0,
             "status": "ok"
           },
           "verified": true
@@ -2005,15 +2004,14 @@
           "check2": {
             "src": "CNBC",
             "id": "@LCO.1",
-            "cnbc": 90.59,
-            "cnbcChange": -0.07,
-            "valueDiff": 2.62,
+            "cnbc": 90.8,
+            "cnbcChange": null,
+            "valueDiff": 2.84,
             "diffUnit": "%",
-            "changeDiff": 2.61,
             "status": "mismatch"
           },
           "rollover": true,
-          "rolloverReason": "與 CNBC 近月報價差 2.62%(CNBC 90.59),疑似 Yahoo 已換到下個月合約",
+          "rolloverReason": "與 CNBC 近月報價差 2.84%(CNBC 90.8),疑似 Yahoo 已換到下個月合約",
           "verified": false
         },
         {
@@ -2319,16 +2317,15 @@
         {
           "name": "比特幣",
           "symbol": "BTC-USD",
-          "value": 50027,
-          "change": 2.85,
+          "value": 49290,
+          "change": -0.13,
           "unit": "%",
-          "dir": "up",
-          "asOf": "2026-12-25",
+          "dir": "down",
+          "asOf": "2026-12-26",
           "live": true,
           "source": "Yahoo",
           "bigMove": false,
           "series": [
-            60495,
             59866,
             59321,
             59959,
@@ -2357,14 +2354,15 @@
             47984,
             46999,
             49187,
-            50027
+            49856,
+            49290
           ],
           "note": "",
           "check": {
             "src": "FRED",
             "id": "CBBTCUSD",
             "status": "mismatch",
-            "through": "2026-12-24",
+            "through": "2026-12-25",
             "latest": false,
             "worstDate": "2026-12-21",
             "yahoo": 44984.3203,
@@ -2376,12 +2374,12 @@
           "check2": {
             "src": "CNBC",
             "id": "BTC.CM=",
-            "cnbc": 49774.13,
-            "cnbcChange": 2.85,
-            "valueDiff": 0.51,
+            "cnbc": 49286.03,
+            "cnbcChange": -0.13,
+            "valueDiff": 0.01,
             "diffUnit": "%",
-            "changeDiff": 1.14,
-            "changeFrom": 1.71,
+            "changeDiff": 1.01,
+            "changeFrom": -1.14,
             "changeAdopted": true,
             "status": "ok"
           },
@@ -2390,16 +2388,15 @@
         {
           "name": "以太幣",
           "symbol": "ETH-USD",
-          "value": 1598.51,
-          "change": 3.32,
+          "value": 1574.55,
+          "change": 0.14,
           "unit": "%",
           "dir": "up",
-          "asOf": "2026-12-25",
+          "asOf": "2026-12-26",
           "live": true,
           "source": "Yahoo",
           "bigMove": false,
           "series": [
-            1687.74,
             1661.08,
             1645.99,
             1654.65,
@@ -2428,14 +2425,15 @@
             1545.01,
             1524.11,
             1560,
-            1598.51
+            1587.82,
+            1574.55
           ],
           "note": "",
           "check": {
             "src": "FRED",
             "id": "CBETHUSD",
             "status": "mismatch",
-            "through": "2026-12-24",
+            "through": "2026-12-25",
             "latest": false,
             "worstDate": "2026-12-21",
             "yahoo": 1485.674,
@@ -2447,12 +2445,12 @@
           "check2": {
             "src": "CNBC",
             "id": "ETH.CM=",
-            "cnbc": 1591.12,
-            "cnbcChange": 3.32,
-            "valueDiff": 0.46,
+            "cnbc": 1575.71,
+            "cnbcChange": 0.14,
+            "valueDiff": 0.07,
             "diffUnit": "%",
-            "changeDiff": 0.85,
-            "changeFrom": 2.47,
+            "changeDiff": 0.98,
+            "changeFrom": -0.84,
             "changeAdopted": true,
             "status": "ok"
           },
@@ -2463,12 +2461,12 @@
         {
           "name": "美元兌台幣(USD/TWD)",
           "symbol": "TWD=X",
-          "value": 32.989,
-          "change": -0.02,
+          "value": 32.983,
+          "change": -0.21,
           "unit": "%",
           "dir": "down",
-          "asOf": "2026-12-25",
-          "live": true,
+          "asOf": "2026-12-26",
+          "live": false,
           "source": "Yahoo",
           "bigMove": false,
           "series": [
@@ -2501,7 +2499,7 @@
             33.016,
             33.078,
             33.054,
-            32.989
+            32.983
           ],
           "note": "",
           "check": {
@@ -2520,16 +2518,10 @@
           "check2": {
             "src": "CNBC",
             "id": "TWD=",
-            "cnbc": 32.99,
-            "cnbcChange": -0.0152,
-            "valueDiff": 0,
-            "diffUnit": "%",
-            "changeDiff": 0.18,
-            "changeFrom": -0.2,
-            "changeAdopted": true,
-            "status": "ok"
+            "status": "skip",
+            "reason": "報價日期不同(Yahoo 2026-12-26 / CNBC 2026-12-25)"
           },
-          "verified": true
+          "verified": false
         },
         {
           "name": "美元兌日圓(USD/JPY)",
@@ -2539,7 +2531,7 @@
           "unit": "%",
           "dir": "down",
           "asOf": "2026-12-25",
-          "live": true,
+          "live": false,
           "source": "Yahoo",
           "bigMove": false,
           "series": [
@@ -2591,11 +2583,11 @@
           "check2": {
             "src": "CNBC",
             "id": "JPY=",
-            "cnbc": 161.87,
-            "cnbcChange": -0.0432,
-            "valueDiff": 0.04,
+            "cnbc": 161.92,
+            "cnbcChange": -0.0124,
+            "valueDiff": 0.07,
             "diffUnit": "%",
-            "changeDiff": 0.03,
+            "changeDiff": 0,
             "status": "ok"
           },
           "verified": true
@@ -2603,12 +2595,12 @@
         {
           "name": "歐元兌美元(EUR/USD)",
           "symbol": "EURUSD=X",
-          "value": 1.0716,
-          "change": -0.07,
+          "value": 1.0704,
+          "change": 0.28,
           "unit": "%",
-          "dir": "down",
+          "dir": "up",
           "asOf": "2026-12-25",
-          "live": true,
+          "live": false,
           "source": "Yahoo",
           "bigMove": false,
           "series": [
@@ -2641,7 +2633,7 @@
             1.0707,
             1.0703,
             1.0675,
-            1.0716
+            1.0704
           ],
           "note": "",
           "check": {
@@ -2661,12 +2653,9 @@
             "src": "CNBC",
             "id": "EUR=",
             "cnbc": 1.0696,
-            "cnbcChange": -0.0654,
-            "valueDiff": 0.19,
+            "cnbcChange": null,
+            "valueDiff": 0.07,
             "diffUnit": "%",
-            "changeDiff": 0.46,
-            "changeFrom": 0.39,
-            "changeAdopted": true,
             "status": "ok"
           },
           "verified": true
@@ -2674,12 +2663,12 @@
         {
           "name": "美元兌人民幣(USD/CNY)",
           "symbol": "CNY=X",
-          "value": 6.6704,
-          "change": 0.03,
+          "value": 6.6803,
+          "change": -0.37,
           "unit": "%",
-          "dir": "up",
-          "asOf": "2026-12-25",
-          "live": true,
+          "dir": "down",
+          "asOf": "2026-12-26",
+          "live": false,
           "source": "Yahoo",
           "bigMove": false,
           "series": [
@@ -2712,7 +2701,7 @@
             6.7052,
             6.7052,
             6.7052,
-            6.6704
+            6.6803
           ],
           "note": "",
           "check": {
@@ -2731,55 +2720,37 @@
           "check2": {
             "src": "CNBC",
             "id": "CNY=",
-            "cnbc": 6.6808,
-            "cnbcChange": 0.03,
-            "valueDiff": 0.16,
-            "diffUnit": "%",
-            "changeDiff": 0.55,
-            "changeFrom": -0.52,
-            "changeAdopted": true,
-            "status": "ok"
+            "status": "skip",
+            "reason": "報價日期不同(Yahoo 2026-12-26 / CNBC 2026-12-25)"
           },
-          "verified": true
+          "verified": false
         }
       ]
     },
     "news": [
       {
-        "title": "美股聖誕前夕縮短交易日收高,美中休戰延長提振道瓊+0.86%",
-        "summary": "12/24道瓊收50,539、標普500收7,431、那指收25,187;標普500是11/13以來最高收盤,仍距高點約5%。漲勢歸因於美中休戰延長與AI樂觀情緒,風險包括晶片出口限制、高利率與科技股高估值;10年期殖利率約5.03%。",
-        "source": "Motley Fool",
-        "url": "https://fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally"
+        "title": "中國誓言反制美國晶片出口管制法案,警告全球供應鏈恐「動盪混亂」",
+        "summary": "中國商務部12/25表示將「堅決採取反制措施」,稱法案阻礙科技發展、破壞公平競爭,美方須負全責;外交部發言人稱法案嚴重損害雙邊關係,偏離兩國元首共識。",
+        "source": "Free Malaysia Today",
+        "url": "https://www.freemalaysiatoday.com/category/business/2026/12/25/china-vows-to-retaliate-against-us-chip-export-controls"
       },
       {
-        "title": "川普:晶片出口管制法案「會引發很多問題,但我會簽」",
-        "summary": "川普12/24對NBC表示會在法案送達後簽署,稍早他曾對華爾街日報警告可能引發貿易戰。法案為2018年以來最全面的出口管制立法;消息後晶片股一度跌至盤中低點後收復部分跌幅,輝達盤後約-0.7%。",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html"
+        "title": "川普稱會簽出口管制法案,分析:稀土為中方可能反制工具",
+        "summary": "法案給商務部生效後150天對關鍵晶片設備實施全國性管制,並要求拒發最強資料中心晶片對中國實體的許可。ASML跌1.5%、東京威力科創跌1.75%、輝達漲0.72%;分析師認為稀土出口限制是北京可快速使用的手段。",
+        "source": "Mugglehead",
+        "url": "https://mugglehead.com/china-countermeasures-trump-chip-export-bill-signing/"
       },
       {
-        "title": "日本、中國股市聖誕日下跌,多數亞洲市場休市",
-        "summary": "12/25日經225-0.6%收60,245、上證-0.8%收3,557.74;美股連續第二週上漲,標普500一週前曾較高點低近12%。布蘭特油價約88.22美元,北京對美國晶片法案表達抗議,可能以稀土反制。",
-        "source": "AP(KSAT轉載)",
-        "url": "https://www.ksat.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/"
+        "title": "出口管制現代化法案涵蓋ASML微影設備與海外算力,後續細則決定衝擊",
+        "summary": "法案12/21通過國會,涵蓋先進AI晶片、晶片製造設備與海外資料中心算力存取三大面向;部分執行細節交由總統裁量,尚無中方具體報復措施,下一步是總統簽署與施行細則。",
+        "source": "Chip Dispatch",
+        "url": "https://chipdispatch.com/articles/trump-to-sign-export-controls-modernization-act-targeting-asml-gear"
       },
       {
-        "title": "輝達一週大漲約15%,川普稱Blackwell「15分鐘就過時」",
-        "summary": "川普12/23在海湖莊園表示美國將保留最先進晶片、其餘可外銷;輝達約141.38美元,本月與今年仍為下跌。輝達12/9警告出口管制相關罰款「可能重大」,Q4財測不含中國資料中心收入;簽署或否決期限為1/1。",
-        "source": "24/7 Wall St.",
-        "url": "https://247wallst.com/investing/2026/12/24/obsolete-in-15-minutes-says-donald-trump-of-nvidias-blackwell-chips-the-stock-has-surged-15-in-a-week-as-he-pushes-back-on-a-chip-export-bill/"
-      },
-      {
-        "title": "比特幣聖誕日重返5萬美元,選擇權到期後空頭遭清算",
-        "summary": "約108億美元BTC與ETH選擇權12/25到期,BTC最大痛點6萬美元;現貨比特幣ETF 12/24淨流入約2.82億美元(CoinGape口徑)。技術面RSI接近超買,上檔目標5.5萬、支撐4.5萬美元。",
-        "source": "CoinGape",
-        "url": "https://coingape.com/markets/bitcoin-price-reclaims-50k-on-christmas-day-after-10-83b-options-expiry-more-recovery/"
-      },
-      {
-        "title": "聖誕行情來臨,比特幣兩週來首度回到5萬美元",
-        "summary": "韓國Edaily指出油價下跌緩和通膨疑慮、科技與AI股走強及空頭清算推升漲勢;美國現貨比特幣ETF 12/24淨流入6,885萬美元(與CoinGape口徑不同),但近七天仍淨流出4.5億美元。分析師認為4.75萬美元為關鍵支撐,能否延續取決於年後買盤。",
-        "source": "Edaily",
-        "url": "https://en.edaily.co.kr/news/eda202612255127/"
+        "title": "伊朗稱油輪觸水雷起火,荷莫茲海峽航運仍遠低於戰前",
+        "summary": "伊朗革命衛隊稱3艘油輪觸水雷爆炸起火(未獨立證實);英國海事機構確認部分攻擊,卡達一艘天然氣船遇襲。12/10~16通行約174航次,較戰前低約80%,布蘭特油價休市前約90美元。",
+        "source": "IBTimes Australia",
+        "url": "https://ibtimes.com.au/iran-attacks-shipping-strait-hormuz-1881866"
       }
     ],
     "macro": [
@@ -2792,7 +2763,7 @@
         "change": 0,
         "unit": "%",
         "dir": "flat",
-        "period": "2026-12-24",
+        "period": "2026-12-25",
         "freq": "daily",
         "series": [
           4,
@@ -2839,7 +2810,7 @@
           4,
           4,
           4,
-          4,
+          4.25,
           4.25,
           4.25,
           4.25,
@@ -4157,8 +4128,8 @@
       }
     ],
     "calendar": {
-      "from": "2026-12-25",
-      "to": "2027-01-01",
+      "from": "2026-12-26",
+      "to": "2027-01-02",
       "tz": "Asia/Taipei",
       "nasdaqOffset": -1,
       "calibrated": false,
@@ -4166,30 +4137,30 @@
         "start": "2027-01-26",
         "end": "2027-01-27",
         "sep": false,
-        "daysToDecision": 33,
+        "daysToDecision": 32,
         "decisionTpe": "01-28 03:00"
       },
       "events": [],
       "earnings": [],
       "warnings": [
-        "經濟日曆 2026-12-24 抓取失敗:HTTP 503",
-        "經濟日曆 2026-12-26 抓取失敗:HTTP 503",
         "經濟日曆 2026-12-25 抓取失敗:HTTP 503",
-        "經濟日曆 2026-12-28 抓取失敗:HTTP 503",
-        "經濟日曆 2026-12-29 抓取失敗:HTTP 503",
         "經濟日曆 2026-12-27 抓取失敗:HTTP 503",
-        "經濟日曆 2026-12-31 抓取失敗:HTTP 503",
+        "經濟日曆 2026-12-26 抓取失敗:HTTP 503",
+        "經濟日曆 2026-12-29 抓取失敗:HTTP 503",
+        "經濟日曆 2026-12-28 抓取失敗:HTTP 503",
         "經濟日曆 2026-12-30 抓取失敗:HTTP 503",
-        "經濟日曆 2027-01-02 抓取失敗:HTTP 503",
+        "經濟日曆 2026-12-31 抓取失敗:HTTP 503",
         "經濟日曆 2027-01-01 抓取失敗:HTTP 503",
+        "經濟日曆 2027-01-03 抓取失敗:HTTP 503",
+        "經濟日曆 2027-01-02 抓取失敗:HTTP 503",
         "無法用初領失業金校準 Nasdaq 日期偏移,沿用預設 -1 天",
         "財報日曆 2026-12-25 抓取失敗:HTTP 503",
         "財報日曆 2026-12-26 抓取失敗:HTTP 503",
-        "財報日曆 2026-12-24 抓取失敗:HTTP 503",
-        "財報日曆 2026-12-29 抓取失敗:HTTP 503",
-        "財報日曆 2026-12-28 抓取失敗:HTTP 503",
         "財報日曆 2026-12-27 抓取失敗:HTTP 503",
+        "財報日曆 2026-12-29 抓取失敗:HTTP 503",
         "財報日曆 2026-12-30 抓取失敗:HTTP 503",
+        "財報日曆 2026-12-28 抓取失敗:HTTP 503",
+        "財報日曆 2027-01-01 抓取失敗:HTTP 503",
         "財報日曆 2026-12-31 抓取失敗:HTTP 503"
       ]
     },
@@ -4550,11 +4521,11 @@
     {
       "op": "appendTimeline",
       "id": "evt-chip-export-bill-2026",
-      "note": "12/24 川普對NBC改口稱「會簽」晶片出口管制法案;簽署或否決期限為1/1,具體簽署時間尚未公布(Yahoo Finance、24/7 Wall St.)",
+      "note": "12/25 中國商務部稱將「堅決採取反制措施」,外交部批法案嚴重損害雙邊關係;川普稱會簽,截至聖誕夜仍未簽署(Free Malaysia Today、Mugglehead)",
       "sources": [
-        "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html"
+        "https://www.freemalaysiatoday.com/category/business/2026/12/25/china-vows-to-retaliate-against-us-chip-export-controls"
       ]
     }
   ],
-  "marketFetchedAt": "2026-12-25T13:01:38.018Z"
+  "marketFetchedAt": "2026-12-26T13:01:46.677Z"
 }
